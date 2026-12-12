@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Investment Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Project investment growth from a starting sum and monthly deposits. Free, fast and accurate investment calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/investment-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Investment Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Project investment growth from a starting sum and monthly deposits. Free, fast and accurate investment calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/investment-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Investment Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Project investment growth from a starting sum and monthly deposits. Free, fast and accurate investment calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Investment Calculator","url":"https://huain12.github.io/calculator/investment-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Project investment growth from a starting sum and monthly deposits."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Finance Calculators","item":"https://huain12.github.io/calculator/category/finance/"},{"@type":"ListItem","position":3,"name":"Investment Calculator","item":"https://huain12.github.io/calculator/investment-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a 7% return realistic?","acceptedAnswer":{"@type":"Answer","text":"It is a common long-term assumption for diversified stock portfolios before inflation, but returns vary widely year to year and nothing is guaranteed."}},{"@type":"Question","name":"Are taxes and fees included?","acceptedAnswer":{"@type":"Answer","text":"No. Taxes, fund fees and inflation would all reduce the real value of the projected amount."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/finance/">Finance Calculators</a><span aria-hidden="true">›</span>
+<span aria-current="page">Investment Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Finance Calculators</span>
+<h1>Investment Calculator</h1>
+<p class="lede">Project investment growth from a starting sum and monthly deposits.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="investment-calculator">
+<section class="panel" aria-label="Investment Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Investment Calculator works</h2>
+<p>Regular monthly investing plus compound growth can build a large sum even from modest deposits. The projection assumes the same return every month, which real investments never deliver exactly. Use it to compare scenarios, not as a promise.</p>
+<h2>Formula</h2>
+<div class="formula-box">Future value = initial × (1 + i)^n + monthly × ((1 + i)^n − 1) ÷ i, where i is the monthly return and n the number of months.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Initial investment:</strong> 10000 $</li><li><strong>Monthly contribution:</strong> 500 $</li><li><strong>Expected annual return:</strong> 7 %</li><li><strong>Years:</strong> 20</li></ul>
+<p>$10,000 plus $500 a month at 7% for 20 years grows to about $300,850.72.</p>
+<p>Result: <span class="ex-result">$300,850.72</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Is a 7% return realistic?</summary><p>It is a common long-term assumption for diversified stock portfolios before inflation, but returns vary widely year to year and nothing is guaranteed.</p></details>
+<details><summary>Are taxes and fees included?</summary><p>No. Taxes, fund fees and inflation would all reduce the real value of the projected amount.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Finance Calculators and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="finance" data-search="compound interest calculator finance calculators compound interest calculator, compound growth, interest on interest see how savings grow with compound interest and monthly contributions.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/><line x1="3" y1="21" x2="21" y2="21"/></svg></span>
+<h3><a href="../compound-interest-calculator/">Compound Interest Calculator</a></h3></div>
+<p>See how savings grow with compound interest and monthly contributions.</p>
+<div class="card-meta"><span class="badge">Finance</span>
+<button type="button" class="fav-btn" data-fav="compound-interest-calculator" aria-pressed="false" aria-label="Favorite Compound Interest Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="finance" data-search="retirement calculator finance calculators retirement calculator, retirement savings projection, pension estimate project how much you could have saved by retirement age.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/><line x1="3" y1="21" x2="21" y2="21"/></svg></span>
+<h3><a href="../retirement-calculator/">Retirement Calculator</a></h3></div>
+<p>Project how much you could have saved by retirement age.</p>
+<div class="card-meta"><span class="badge">Finance</span>
+<button type="button" class="fav-btn" data-fav="retirement-calculator" aria-pressed="false" aria-label="Favorite Retirement Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="finance" data-search="roi calculator finance calculators roi calculator, return on investment, investment return percent measure return on investment as a percentage and cash gain.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/><line x1="3" y1="21" x2="21" y2="21"/></svg></span>
+<h3><a href="../roi-calculator/">ROI Calculator</a></h3></div>
+<p>Measure return on investment as a percentage and cash gain.</p>
+<div class="card-meta"><span class="badge">Finance</span>
+<button type="button" class="fav-btn" data-fav="roi-calculator" aria-pressed="false" aria-label="Favorite ROI Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="finance" data-search="simple interest calculator finance calculators simple interest calculator, interest formula, principal rate time calculate simple interest on a principal over time at a fixed rate.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/><line x1="3" y1="21" x2="21" y2="21"/></svg></span>
+<h3><a href="../simple-interest-calculator/">Simple Interest Calculator</a></h3></div>
+<p>Calculate simple interest on a principal over time at a fixed rate.</p>
+<div class="card-meta"><span class="badge">Finance</span>
+<button type="button" class="fav-btn" data-fav="simple-interest-calculator" aria-pressed="false" aria-label="Favorite Simple Interest Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="finance" data-search="loan calculator finance calculators loan calculator, monthly payment, loan repayment, amortization work out monthly loan payments, total interest and total cost.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/><line x1="3" y1="21" x2="21" y2="21"/></svg></span>
+<h3><a href="../loan-calculator/">Loan Calculator</a></h3></div>
+<p>Work out monthly loan payments, total interest and total cost.</p>
+<div class="card-meta"><span class="badge">Finance</span>
+<button type="button" class="fav-btn" data-fav="loan-calculator" aria-pressed="false" aria-label="Favorite Loan Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="finance" data-search="emi calculator finance calculators emi calculator, equated monthly instalment, loan emi calculate your equated monthly instalment for any loan tenure.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 6-8"/><path d="M14 6h4v4"/><line x1="3" y1="21" x2="21" y2="21"/></svg></span>
+<h3><a href="../emi-calculator/">EMI Calculator</a></h3></div>
+<p>Calculate your Equated Monthly Instalment for any loan tenure.</p>
+<div class="card-meta"><span class="badge">Finance</span>
+<button type="button" class="fav-btn" data-fav="emi-calculator" aria-pressed="false" aria-label="Favorite EMI Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-b.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
