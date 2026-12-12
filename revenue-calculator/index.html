@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revenue Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Calculate revenue from units sold, price and optional discount. Free, fast and accurate revenue calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/revenue-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Revenue Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Calculate revenue from units sold, price and optional discount. Free, fast and accurate revenue calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/revenue-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Revenue Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Calculate revenue from units sold, price and optional discount. Free, fast and accurate revenue calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Revenue Calculator","url":"https://huain12.github.io/calculator/revenue-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Calculate revenue from units sold, price and optional discount."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Business","item":"https://huain12.github.io/calculator/category/business/"},{"@type":"ListItem","position":3,"name":"Revenue Calculator","item":"https://huain12.github.io/calculator/revenue-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is revenue the same as profit?","acceptedAnswer":{"@type":"Answer","text":"No. Profit is revenue minus all costs; a business can grow revenue while losing money."}},{"@type":"Question","name":"Should I include refunds?","acceptedAnswer":{"@type":"Answer","text":"For net revenue, subtract refunds and returns from the gross figure."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/business/">Business</a><span aria-hidden="true">›</span>
+<span aria-current="page">Revenue Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Business</span>
+<h1>Revenue Calculator</h1>
+<p class="lede">Calculate revenue from units sold, price and optional discount.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="revenue-calculator">
+<section class="panel" aria-label="Revenue Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Revenue Calculator works</h2>
+<p>Revenue is simply what customers paid for what you sold, before subtracting any costs. Discounts reduce the effective price, so heavy promotion needs a big jump in units to pay off. Track revenue alongside margins to see whether growth is actually profitable.</p>
+<h2>Formula</h2>
+<div class="formula-box">Revenue = Units sold × Price per unit × (1 − Discount ÷ 100).</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Units sold:</strong> 500</li><li><strong>Price per unit:</strong> 40 $</li><li><strong>Average discount (optional):</strong> 0 %</li></ul>
+<p>500 units at $40 each: 500 × 40 = $20,000.00 revenue.</p>
+<p>Result: <span class="ex-result">$20,000.00</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Is revenue the same as profit?</summary><p>No. Profit is revenue minus all costs; a business can grow revenue while losing money.</p></details>
+<details><summary>Should I include refunds?</summary><p>For net revenue, subtract refunds and returns from the gross figure.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Business and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="business" data-search="business profit calculator business business profit calculator, net profit, gross profit margin work out gross and net profit plus margins from revenue and costs.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></span>
+<h3><a href="../business-profit-calculator/">Business Profit Calculator</a></h3></div>
+<p>Work out gross and net profit plus margins from revenue and costs.</p>
+<div class="card-meta"><span class="badge">Business</span>
+<button type="button" class="fav-btn" data-fav="business-profit-calculator" aria-pressed="false" aria-label="Favorite Business Profit Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="business" data-search="invoice calculator business invoice calculator, invoice total, bill calculator tax discount build an invoice total with quantity, discount and tax included.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></span>
+<h3><a href="../invoice-calculator/">Invoice Calculator</a></h3></div>
+<p>Build an invoice total with quantity, discount and tax included.</p>
+<div class="card-meta"><span class="badge">Business</span>
+<button type="button" class="fav-btn" data-fav="invoice-calculator" aria-pressed="false" aria-label="Favorite Invoice Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="business" data-search="business growth calculator business business growth calculator, growth rate, cagr calculator measure total growth and compound annual growth rate (cagr).">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></span>
+<h3><a href="../business-growth-calculator/">Business Growth Calculator</a></h3></div>
+<p>Measure total growth and compound annual growth rate (CAGR).</p>
+<div class="card-meta"><span class="badge">Business</span>
+<button type="button" class="fav-btn" data-fav="business-growth-calculator" aria-pressed="false" aria-label="Favorite Business Growth Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="business" data-search="expense calculator business expense calculator, monthly expenses total, spending breakdown total your monthly expenses and see the yearly cost breakdown.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></span>
+<h3><a href="../expense-calculator/">Expense Calculator</a></h3></div>
+<p>Total your monthly expenses and see the yearly cost breakdown.</p>
+<div class="card-meta"><span class="badge">Business</span>
+<button type="button" class="fav-btn" data-fav="expense-calculator" aria-pressed="false" aria-label="Favorite Expense Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="business" data-search="commission calculator business commission calculator, sales commission, commission rate calculate sales commission, with optional base salary added.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></span>
+<h3><a href="../commission-calculator/">Commission Calculator</a></h3></div>
+<p>Calculate sales commission, with optional base salary added.</p>
+<div class="card-meta"><span class="badge">Business</span>
+<button type="button" class="fav-btn" data-fav="commission-calculator" aria-pressed="false" aria-label="Favorite Commission Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="business" data-search="salary calculator business salary calculator, annual to hourly, monthly pay converter convert annual salary to monthly, weekly, daily and hourly pay.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></span>
+<h3><a href="../salary-calculator/">Salary Calculator</a></h3></div>
+<p>Convert annual salary to monthly, weekly, daily and hourly pay.</p>
+<div class="card-meta"><span class="badge">Business</span>
+<button type="button" class="fav-btn" data-fav="salary-calculator" aria-pressed="false" aria-label="Favorite Salary Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-f.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
