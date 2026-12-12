@@ -3,24 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ultimate Calculator Pro — 150+ Free Online Calculators</title>
-<meta name="description" content="Calculate anything with 150+ free online calculators: percentage, age, BMI, loan, mortgage, compound interest, GPA, scientific and more. Fast, accurate, no sign-up.">
+<title>Free Online Calculator – Scientific &amp; All-in-One Calculator</title>
+<meta name="description" content="Free online scientific calculator with sin, cos, tan, log, roots, powers and history — plus 150 calculators for percentage, age, BMI, loans, mortgages and more. No sign-up.">
 <link rel="canonical" href="https://huain12.github.io/calculator/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ultimate Calculator Pro">
-<meta property="og:title" content="Ultimate Calculator Pro — 150+ Free Online Calculators">
-<meta property="og:description" content="Calculate anything with 150+ free online calculators: percentage, age, BMI, loan, mortgage, compound interest, GPA, scientific and more. Fast, accurate, no sign-up.">
+<meta property="og:title" content="Free Online Calculator – Scientific &amp; All-in-One Calculator">
+<meta property="og:description" content="Free online scientific calculator with sin, cos, tan, log, roots, powers and history — plus 150 calculators for percentage, age, BMI, loans, mortgages and more. No sign-up.">
 <meta property="og:url" content="https://huain12.github.io/calculator/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Ultimate Calculator Pro — 150+ Free Online Calculators">
-<meta name="twitter:description" content="Calculate anything with 150+ free online calculators: percentage, age, BMI, loan, mortgage, compound interest, GPA, scientific and more. Fast, accurate, no sign-up.">
+<meta name="twitter:title" content="Free Online Calculator – Scientific &amp; All-in-One Calculator">
+<meta name="twitter:description" content="Free online scientific calculator with sin, cos, tan, log, roots, powers and history — plus 150 calculators for percentage, age, BMI, loans, mortgages and more. No sign-up.">
 <meta name="theme-color" content="#2563eb">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Ultimate Calculator Pro","url":"https://huain12.github.io/calculator/","description":"Calculate anything with 150+ free online calculators: percentage, age, BMI, loan, mortgage, compound interest, GPA, scientific and more. Fast, accurate, no sign-up."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Ultimate Calculator Pro","url":"https://huain12.github.io/calculator/","description":"Free online scientific calculator with sin, cos, tan, log, roots, powers and history — plus 150 calculators for percentage, age, BMI, loans, mortgages and more. No sign-up."},{"@type":"WebApplication","name":"Free Online Scientific Calculator","url":"https://huain12.github.io/calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Scientific calculator with trigonometry, logarithms, roots, powers, percent, history and keyboard support."}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -42,16 +42,39 @@
 </header>
 
 <main id="main">
-<section class="hero">
+<section class="sci-hero">
 <div class="wrap">
-<h1>Free Online Calculators<br>for <span class="grad">Everyday Life</span></h1>
-<p>Calculate anything with our collection of free, accurate and easy-to-use online calculators.</p>
-<div class="search-box">
-<label class="sr-only" for="calc-search" style="position:absolute;left:-9999px">Search calculators</label>
-<input id="calc-search" type="search" placeholder="Search 150+ calculators… try “percentage” or “loan”" autocomplete="off" aria-label="Search calculators">
-<span class="search-icon" aria-hidden="true">⌕</span>
-<div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+<h1>Free Online <span class="grad">Calculator</span></h1>
+<p class="sci-sub">A fast, accurate scientific calculator right here — plus 150 free calculators for percentage, age, BMI, loans, mortgages, GPA and everyday life. No sign-up, works on any device.</p>
+
+<div class="sci-calc" id="sci-calc">
+<div class="sci-display">
+<div class="sci-display-top"><span class="sci-mode" id="sci-mode">DEG</span><span class="sci-expr" id="sci-expr" aria-live="polite"></span></div>
+<div class="sci-value" id="sci-value" aria-live="polite">0</div>
+<div class="sci-error" id="sci-error" role="alert" hidden></div>
 </div>
+<div class="sci-toolbar">
+<button type="button" class="sci-tool" id="sci-fx-toggle" aria-expanded="true" aria-controls="sci-panel">ƒx Scientific</button>
+<button type="button" class="sci-tool" id="sci-history-btn" aria-expanded="false" aria-controls="sci-history-panel">History</button>
+<button type="button" class="sci-tool" id="sci-copy">Copy result</button>
+<label class="sci-precision">Decimals
+<select id="sci-precision" aria-label="Decimal places">
+<option value="10" selected>Auto</option><option value="2">2</option><option value="4">4</option>
+<option value="6">6</option><option value="8">8</option>
+</select></label>
+</div>
+<div class="sci-pads">
+<div class="sci-panel" id="sci-panel" role="group" aria-label="Scientific functions"><button type="button" class="sci-key angle-key" id="sci-angle" aria-label="Angle mode: degrees. Switch to radians">DEG</button><button type="button" class="sci-key" data-key="sin(" aria-label="Sine">sin</button><button type="button" class="sci-key" data-key="cos(" aria-label="Cosine">cos</button><button type="button" class="sci-key" data-key="tan(" aria-label="Tangent">tan</button><button type="button" class="sci-key" data-key="asin(" aria-label="Inverse sine">asin</button><button type="button" class="sci-key" data-key="acos(" aria-label="Inverse cosine">acos</button><button type="button" class="sci-key" data-key="atan(" aria-label="Inverse tangent">atan</button><button type="button" class="sci-key" data-key="log(" aria-label="Logarithm base 10">log</button><button type="button" class="sci-key" data-key="ln(" aria-label="Natural logarithm">ln</button><button type="button" class="sci-key" data-key="√(" aria-label="Square root">√</button><button type="button" class="sci-key" data-key="x²" aria-label="Square">x²</button><button type="button" class="sci-key" data-key="xʸ" aria-label="Power">xʸ</button><button type="button" class="sci-key" data-key="!" aria-label="Factorial">x!</button><button type="button" class="sci-key" data-key="π" aria-label="Pi">π</button><button type="button" class="sci-key" data-key="e" aria-label="Euler's number">e</button><button type="button" class="sci-key" data-key="1/x" aria-label="Reciprocal">1/x</button><button type="button" class="sci-key" data-key="EXP" aria-label="Times ten to the power of">EXP</button><button type="button" class="sci-key" data-key="(" aria-label="Open bracket">(</button><button type="button" class="sci-key" data-key=")" aria-label="Close bracket">)</button><button type="button" class="sci-key" data-key="%" aria-label="Percent">%</button></div>
+<div class="sci-main" role="group" aria-label="Calculator keypad"><button type="button" class="sci-key danger" data-key="AC" aria-label="All clear">AC</button><button type="button" class="sci-key" data-key="⌫" aria-label="Backspace">⌫</button><button type="button" class="sci-key op" data-key="÷" aria-label="Divide">÷</button><button type="button" class="sci-key op" data-key="×" aria-label="Multiply">×</button><button type="button" class="sci-key" data-key="7" aria-label="7">7</button><button type="button" class="sci-key" data-key="8" aria-label="8">8</button><button type="button" class="sci-key" data-key="9" aria-label="9">9</button><button type="button" class="sci-key op" data-key="−" aria-label="Subtract">−</button><button type="button" class="sci-key" data-key="4" aria-label="4">4</button><button type="button" class="sci-key" data-key="5" aria-label="5">5</button><button type="button" class="sci-key" data-key="6" aria-label="6">6</button><button type="button" class="sci-key op" data-key="+" aria-label="Add">+</button><button type="button" class="sci-key" data-key="1" aria-label="1">1</button><button type="button" class="sci-key" data-key="2" aria-label="2">2</button><button type="button" class="sci-key" data-key="3" aria-label="3">3</button><button type="button" class="sci-key eq" data-key="=" aria-label="Equals">=</button><button type="button" class="sci-key" data-key="+/-" aria-label="Change sign">+/−</button><button type="button" class="sci-key" data-key="0" aria-label="0">0</button><button type="button" class="sci-key" data-key="." aria-label="Decimal point">.</button></div>
+</div>
+<div class="sci-history" id="sci-history-panel" hidden>
+<div class="sci-history-head"><h2>Calculation history</h2>
+<button type="button" class="sci-tool" id="sci-history-clear">Clear history</button></div>
+<ul class="sci-history-list" id="sci-history-list"></ul>
+<p class="empty-note" id="sci-history-empty">No calculations yet. Your history is saved on this device only.</p>
+</div>
+</div>
+<p class="sci-hint">Tip: your keyboard works too — type numbers with + − × ÷ and press Enter for =. Percent works like a phone calculator: 15% × 200 = 30.</p>
 <div class="hero-stats">
 <div><strong>150</strong> calculators</div>
 <div><strong>13</strong> categories</div>
@@ -62,16 +85,6 @@
 </section>
 
 <div class="wrap">
-<section class="block" id="favorites-section" style="display:none">
-<div class="section-head"><div><h2>Your favorites</h2><p>Calculators you starred, saved on this device.</p></div></div>
-<div class="grid" id="favorites-grid"></div>
-</section>
-
-<section class="block" id="recent-section" style="display:none">
-<div class="section-head"><div><h2>Recently used</h2><p>Pick up where you left off.</p></div></div>
-<div class="grid" id="recent-grid"></div>
-</section>
-
 <section class="block">
 <div class="section-head"><div><h2>Popular calculators</h2><p>The tools people reach for most.</p></div></div>
 <div class="grid">
@@ -162,10 +175,20 @@
 </div>
 </section>
 
+<section class="block" id="favorites-section" style="display:none">
+<div class="section-head"><div><h2>Your favorites</h2><p>Calculators you starred, saved on this device.</p></div></div>
+<div class="grid" id="favorites-grid"></div>
+</section>
+
+<section class="block" id="recent-section" style="display:none">
+<div class="section-head"><div><h2>Recently used</h2><p>Pick up where you left off.</p></div></div>
+<div class="grid" id="recent-grid"></div>
+</section>
+
 <div class="ad-slot" aria-hidden="true"></div>
 
 <section class="block" id="categories">
-<div class="section-head"><div><h2>Browse by category</h2><p>13 categories covering math to mortgages.</p></div></div>
+<div class="section-head"><div><h2>Calculator categories</h2><p>13 categories covering math to mortgages.</p></div></div>
 <div class="cat-grid">
 <a class="cat-tile" href="category/math/">
 <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
@@ -222,100 +245,14 @@
 </div>
 </section>
 
-<section class="block">
-<div class="section-head"><div><h2>Recently added</h2><p>New tools fresh from the workshop.</p></div></div>
-<div class="grid">
-<article class="card" data-cat="additional" data-search="cagr calculator additional calculators cagr calculator, compound annual growth rate, investment growth rate find the compound annual growth rate between a starting and ending value over years.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
-<h3><a href="cagr-calculator/">CAGR Calculator</a></h3></div>
-<p>Find the compound annual growth rate between a starting and ending value over years.</p>
-<div class="card-meta"><span class="badge">Additional</span>
-<button type="button" class="fav-btn" data-fav="cagr-calculator" aria-pressed="false" aria-label="Favorite CAGR Calculator">☆</button></div>
-</article>
-<article class="card" data-cat="additional" data-search="dividend yield calculator additional calculators dividend yield calculator, dividend income calculator, yield percent calculate dividend yield from annual dividend and share price, plus your yearly income.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
-<h3><a href="dividend-yield-calculator/">Dividend Yield Calculator</a></h3></div>
-<p>Calculate dividend yield from annual dividend and share price, plus your yearly income.</p>
-<div class="card-meta"><span class="badge">Additional</span>
-<button type="button" class="fav-btn" data-fav="dividend-yield-calculator" aria-pressed="false" aria-label="Favorite Dividend Yield Calculator">☆</button></div>
-</article>
-<article class="card" data-cat="additional" data-search="fence calculator additional calculators fence calculator, fence posts needed, fence panels calculator, fencing cost work out how many fence posts and panels you need for a run, and the panel cost.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
-<h3><a href="fence-calculator/">Fence Calculator</a></h3></div>
-<p>Work out how many fence posts and panels you need for a run, and the panel cost.</p>
-<div class="card-meta"><span class="badge">Additional</span>
-<button type="button" class="fav-btn" data-fav="fence-calculator" aria-pressed="false" aria-label="Favorite Fence Calculator">☆</button></div>
-</article>
-<article class="card" data-cat="additional" data-search="gravel calculator additional calculators gravel calculator, gravel tonnes calculator, gravel volume, aggregate calculator estimate gravel volume and weight in tonnes for an area and depth, plus bag count.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
-<h3><a href="gravel-calculator/">Gravel Calculator</a></h3></div>
-<p>Estimate gravel volume and weight in tonnes for an area and depth, plus bag count.</p>
-<div class="card-meta"><span class="badge">Additional</span>
-<button type="button" class="fav-btn" data-fav="gravel-calculator" aria-pressed="false" aria-label="Favorite Gravel Calculator">☆</button></div>
-</article>
-<article class="card" data-cat="additional" data-search="mulch calculator additional calculators mulch calculator, mulch bags needed, mulch volume calculator work out mulch volume and how many bags you need for a bed at a chosen depth.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
-<h3><a href="mulch-calculator/">Mulch Calculator</a></h3></div>
-<p>Work out mulch volume and how many bags you need for a bed at a chosen depth.</p>
-<div class="card-meta"><span class="badge">Additional</span>
-<button type="button" class="fav-btn" data-fav="mulch-calculator" aria-pressed="false" aria-label="Favorite Mulch Calculator">☆</button></div>
-</article>
-<article class="card" data-cat="additional" data-search="pay raise calculator additional calculators pay raise calculator, salary increase calculator, raise percentage see your new salary after a raise given as a percentage or a fixed amount.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
-<h3><a href="pay-raise-calculator/">Pay Raise Calculator</a></h3></div>
-<p>See your new salary after a raise given as a percentage or a fixed amount.</p>
-<div class="card-meta"><span class="badge">Additional</span>
-<button type="button" class="fav-btn" data-fav="pay-raise-calculator" aria-pressed="false" aria-label="Favorite Pay Raise Calculator">☆</button></div>
-</article>
-<article class="card" data-cat="more-tools" data-search="stock average price calculator more useful tools stock average price calculator, average cost per share, average down calculator find your average cost per share after buying the same stock at two different prices.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1 5.6-3.6l-3 3 1.4 1.4 3-3a4 4 0 0 1-5.4 4.6L7 18.2a2 2 0 0 1-2.8-2.8l9.3-9.3a4 4 0 0 1 1-.6z"/></svg></span>
-<h3><a href="stock-average-price-calculator/">Stock Average Price Calculator</a></h3></div>
-<p>Find your average cost per share after buying the same stock at two different prices.</p>
-<div class="card-meta"><span class="badge">More Useful Tools</span>
-<button type="button" class="fav-btn" data-fav="stock-average-price-calculator" aria-pressed="false" aria-label="Favorite Stock Average Price Calculator">☆</button></div>
-</article>
-<article class="card" data-cat="more-tools" data-search="solar savings calculator more useful tools solar savings calculator, solar payback calculator, solar panel savings estimate estimate yearly solar generation, bill savings and payback time for a rooftop system.">
-<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1 5.6-3.6l-3 3 1.4 1.4 3-3a4 4 0 0 1-5.4 4.6L7 18.2a2 2 0 0 1-2.8-2.8l9.3-9.3a4 4 0 0 1 1-.6z"/></svg></span>
-<h3><a href="solar-savings-calculator/">Solar Savings Calculator</a></h3></div>
-<p>Estimate yearly solar generation, bill savings and payback time for a rooftop system.</p>
-<div class="card-meta"><span class="badge">More Useful Tools</span>
-<button type="button" class="fav-btn" data-fav="solar-savings-calculator" aria-pressed="false" aria-label="Favorite Solar Savings Calculator">☆</button></div>
-</article>
-</div>
-</section>
-
-<section class="block">
-<div class="section-head"><div><h2>Featured calculator</h2></div></div>
-<div class="example-box" style="display:flex;gap:22px;flex-wrap:wrap;align-items:center;justify-content:space-between">
-<div style="max-width:640px">
-<h3 style="margin:0 0 8px;font-size:1.3rem">Compound Interest Calculator</h3>
-<p style="color:var(--muted)">Compound interest pays interest on your interest as well as on your original money, so growth speeds up over time. More frequent compounding and regular monthly contributions both raise the final amount. Starting earlier usually matters more than contributing a little extra later.</p>
-</div>
-<a class="btn btn-primary" href="compound-interest-calculator/">Try it now →</a>
-</div>
-</section>
-
-<section class="block">
-<div class="section-head"><div><h2>Why use Ultimate Calculator Pro?</h2></div></div>
-<div class="feature-grid">
-<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span><h3>Accurate formulas</h3><p>Every calculator uses the standard, published formula for its field — shown on the page with a worked example so you can verify the maths yourself.</p></div>
-<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><h3>Instant live results</h3><p>Results update as you type. No page reloads, no waiting, no sign-up and nothing to install.</p></div>
-<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8 3.8c0 5.7-8 10.7-8 10.7z"/></svg></span><h3>Private by design</h3><p>Calculations run entirely in your browser. Your numbers, favorites and history stay on your device.</p></div>
-<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4L3.5 7.5 7 11"/><path d="M3.5 7.5H20"/><path d="M17 13l3.5 3.5L17 20"/><path d="M20.5 16.5H4"/></svg></span><h3>Works everywhere</h3><p>Mobile-first design with dark and light themes, large touch targets and full keyboard support.</p></div>
-</div>
-</section>
-
-<section class="block">
-<div class="section-head"><div><h2>How to use our calculators</h2></div></div>
-<div class="steps">
-<div class="step"><h3>Find your calculator</h3><p>Search by name or browse the categories above — every card opens its own dedicated calculator page.</p></div>
-<div class="step"><h3>Enter your values</h3><p>Type your numbers; units and hints are shown beside each field, and invalid values are flagged with a clear message.</p></div>
-<div class="step"><h3>Read, copy or share</h3><p>See the headline result with a full breakdown, then copy it, share it, or star the calculator for next time.</p></div>
-</div>
-</section>
-
 <section class="block" id="all-calculators">
-<div class="section-head"><div><h2>All calculators</h2><p id="all-count">150 of 150 calculators</p></div></div>
+<div class="section-head"><div><h2>All 150 calculators</h2><p id="all-count">150 of 150 calculators</p></div></div>
+<div class="search-box" style="margin:0 0 22px">
+<label class="sr-only" for="calc-search" style="position:absolute;left:-9999px">Search calculators</label>
+<input id="calc-search" type="search" placeholder="Search 150+ calculators… try “percentage” or “loan”" autocomplete="off" aria-label="Search calculators">
+<span class="search-icon" aria-hidden="true">⌕</span>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+</div>
 <div class="chips" role="group" aria-label="Filter by category">
 <button type="button" class="chip" data-cat-filter="all" aria-pressed="true">All</button>
 <button type="button" class="chip" data-cat-filter="math" aria-pressed="false">Math</button><button type="button" class="chip" data-cat-filter="finance" aria-pressed="false">Finance</button><button type="button" class="chip" data-cat-filter="health" aria-pressed="false">Health &amp; Fitness</button><button type="button" class="chip" data-cat-filter="age-date" aria-pressed="false">Age &amp; Date</button><button type="button" class="chip" data-cat-filter="education" aria-pressed="false">Education</button><button type="button" class="chip" data-cat-filter="business" aria-pressed="false">Business</button><button type="button" class="chip" data-cat-filter="construction" aria-pressed="false">Construction &amp; Home</button><button type="button" class="chip" data-cat-filter="conversion" aria-pressed="false">Unit Converters</button><button type="button" class="chip" data-cat-filter="automotive" aria-pressed="false">Automotive</button><button type="button" class="chip" data-cat-filter="everyday" aria-pressed="false">Everyday</button><button type="button" class="chip" data-cat-filter="advanced-math" aria-pressed="false">Advanced Math</button><button type="button" class="chip" data-cat-filter="more-tools" aria-pressed="false">More Useful Tools</button><button type="button" class="chip" data-cat-filter="additional" aria-pressed="false">Additional</button>
@@ -1375,11 +1312,105 @@
 <p class="empty-note" id="all-none" style="display:none">No calculators match your search and filter. Try clearing the search box.</p>
 </section>
 
+<section class="block">
+<div class="section-head"><div><h2>Recently added calculators</h2><p>New tools fresh from the workshop.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="additional" data-search="cagr calculator additional calculators cagr calculator, compound annual growth rate, investment growth rate find the compound annual growth rate between a starting and ending value over years.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="cagr-calculator/">CAGR Calculator</a></h3></div>
+<p>Find the compound annual growth rate between a starting and ending value over years.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="cagr-calculator" aria-pressed="false" aria-label="Favorite CAGR Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="dividend yield calculator additional calculators dividend yield calculator, dividend income calculator, yield percent calculate dividend yield from annual dividend and share price, plus your yearly income.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="dividend-yield-calculator/">Dividend Yield Calculator</a></h3></div>
+<p>Calculate dividend yield from annual dividend and share price, plus your yearly income.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="dividend-yield-calculator" aria-pressed="false" aria-label="Favorite Dividend Yield Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="fence calculator additional calculators fence calculator, fence posts needed, fence panels calculator, fencing cost work out how many fence posts and panels you need for a run, and the panel cost.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="fence-calculator/">Fence Calculator</a></h3></div>
+<p>Work out how many fence posts and panels you need for a run, and the panel cost.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="fence-calculator" aria-pressed="false" aria-label="Favorite Fence Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="gravel calculator additional calculators gravel calculator, gravel tonnes calculator, gravel volume, aggregate calculator estimate gravel volume and weight in tonnes for an area and depth, plus bag count.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="gravel-calculator/">Gravel Calculator</a></h3></div>
+<p>Estimate gravel volume and weight in tonnes for an area and depth, plus bag count.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="gravel-calculator" aria-pressed="false" aria-label="Favorite Gravel Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="mulch calculator additional calculators mulch calculator, mulch bags needed, mulch volume calculator work out mulch volume and how many bags you need for a bed at a chosen depth.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="mulch-calculator/">Mulch Calculator</a></h3></div>
+<p>Work out mulch volume and how many bags you need for a bed at a chosen depth.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="mulch-calculator" aria-pressed="false" aria-label="Favorite Mulch Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="pay raise calculator additional calculators pay raise calculator, salary increase calculator, raise percentage see your new salary after a raise given as a percentage or a fixed amount.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="pay-raise-calculator/">Pay Raise Calculator</a></h3></div>
+<p>See your new salary after a raise given as a percentage or a fixed amount.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="pay-raise-calculator" aria-pressed="false" aria-label="Favorite Pay Raise Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="more-tools" data-search="stock average price calculator more useful tools stock average price calculator, average cost per share, average down calculator find your average cost per share after buying the same stock at two different prices.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1 5.6-3.6l-3 3 1.4 1.4 3-3a4 4 0 0 1-5.4 4.6L7 18.2a2 2 0 0 1-2.8-2.8l9.3-9.3a4 4 0 0 1 1-.6z"/></svg></span>
+<h3><a href="stock-average-price-calculator/">Stock Average Price Calculator</a></h3></div>
+<p>Find your average cost per share after buying the same stock at two different prices.</p>
+<div class="card-meta"><span class="badge">More Useful Tools</span>
+<button type="button" class="fav-btn" data-fav="stock-average-price-calculator" aria-pressed="false" aria-label="Favorite Stock Average Price Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="more-tools" data-search="solar savings calculator more useful tools solar savings calculator, solar payback calculator, solar panel savings estimate estimate yearly solar generation, bill savings and payback time for a rooftop system.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1 5.6-3.6l-3 3 1.4 1.4 3-3a4 4 0 0 1-5.4 4.6L7 18.2a2 2 0 0 1-2.8-2.8l9.3-9.3a4 4 0 0 1 1-.6z"/></svg></span>
+<h3><a href="solar-savings-calculator/">Solar Savings Calculator</a></h3></div>
+<p>Estimate yearly solar generation, bill savings and payback time for a rooftop system.</p>
+<div class="card-meta"><span class="badge">More Useful Tools</span>
+<button type="button" class="fav-btn" data-fav="solar-savings-calculator" aria-pressed="false" aria-label="Favorite Solar Savings Calculator">☆</button></div>
+</article>
+</div>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Featured calculator</h2></div></div>
+<div class="example-box" style="display:flex;gap:22px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+<div style="max-width:640px">
+<h3 style="margin:0 0 8px;font-size:1.3rem">Compound Interest Calculator</h3>
+<p style="color:var(--muted)">Compound interest pays interest on your interest as well as on your original money, so growth speeds up over time. More frequent compounding and regular monthly contributions both raise the final amount. Starting earlier usually matters more than contributing a little extra later.</p>
+</div>
+<a class="btn btn-primary" href="compound-interest-calculator/">Try it now →</a>
+</div>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Why use Ultimate Calculator Pro?</h2></div></div>
+<div class="feature-grid">
+<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span><h3>Accurate formulas</h3><p>Every calculator uses the standard, published formula for its field — shown on the page with a worked example so you can verify the maths yourself.</p></div>
+<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><h3>Instant live results</h3><p>Results update as you type. No page reloads, no waiting, no sign-up and nothing to install.</p></div>
+<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5S4 15.5 4 9.8A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8 3.8c0 5.7-8 10.7-8 10.7z"/></svg></span><h3>Private by design</h3><p>Calculations run entirely in your browser. Your numbers, favorites and history stay on your device.</p></div>
+<div class="feature"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4L3.5 7.5 7 11"/><path d="M3.5 7.5H20"/><path d="M17 13l3.5 3.5L17 20"/><path d="M20.5 16.5H4"/></svg></span><h3>Works everywhere</h3><p>Mobile-first design with dark and light themes, large touch targets and full keyboard support.</p></div>
+</div>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>How to use our calculators</h2></div></div>
+<div class="steps">
+<div class="step"><h3>Use the scientific calculator</h3><p>Tap the keys or type on your keyboard — trigonometry, logarithms, roots, powers and percent all work instantly, with history saved on your device.</p></div>
+<div class="step"><h3>Find a specialist calculator</h3><p>Search by name or browse the categories — every card opens its own dedicated calculator page with formula and example.</p></div>
+<div class="step"><h3>Read, copy or share</h3><p>See the headline result with a full breakdown, then copy it, share it, or star the calculator for next time.</p></div>
+</div>
+</section>
+
 <div class="ad-slot" aria-hidden="true"></div>
 
 <section class="block faq">
 <div class="section-head"><div><h2>Frequently asked questions</h2></div></div>
-<details><summary>Are these calculators really free?</summary><p>Yes. All 150 calculators are completely free to use, with no account, no downloads and no limits.</p></details>
+<details><summary>How do I use the scientific calculator on this page?</summary><p>Tap the keys or use your keyboard: type an expression such as 25 + 35 and press Enter or =. Scientific keys cover sin, cos, tan and their inverses, log, ln, square root, powers, factorial, π and e. Use the DEG/RAD key to switch angle mode, and the History button to see or reuse past calculations.</p></details>
+<details><summary>How does the percent key work?</summary><p>Percent after a value means “divide by 100”, like a phone calculator: 15% × 200 = 30 and 200 × 15% = 30. Between two numbers it is modulo (remainder): 7%3 = 1.</p></details>
+<details><summary>Are these calculators really free?</summary><p>Yes. The scientific calculator and all 150 specialist calculators are completely free to use, with no account, no downloads and no limits.</p></details>
 <details><summary>How accurate are the results?</summary><p>Each calculator uses the standard formula for its field, displayed on its page with a worked example. Results are rounded for display; you can change the decimal places on any calculator. For financial, tax or medical decisions, treat results as estimates and consult a qualified professional.</p></details>
 <details><summary>Do you store my numbers?</summary><p>No. Calculations happen in your browser. Favorites, recent calculators and history are saved only in your browser's local storage on your own device.</p></details>
 <details><summary>Can I use the calculators on my phone?</summary><p>Yes — the site is mobile-first, works in any modern browser, and supports dark mode and keyboard input.</p></details>
@@ -1388,6 +1419,7 @@
 </main>
 <script src="assets/js/index-data.js" defer></script>
 <script src="assets/js/home.js" defer></script>
+<script src="assets/js/scientific.js" defer></script>
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-grid">
