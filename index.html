@@ -74,6 +74,12 @@
 <p class="empty-note" id="sci-history-empty">No calculations yet. Your history is saved on this device only.</p>
 </div>
 </div>
+<div class="search-box hero-search">
+<label class="sr-only" for="calc-search" style="position:absolute;left:-9999px">Search calculators</label>
+<input id="calc-search" type="search" placeholder="Search 150+ calculators… try “percentage” or “loan”" autocomplete="off" aria-label="Search calculators">
+<span class="search-icon" aria-hidden="true">⌕</span>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+</div>
 <p class="sci-hint">Tip: your keyboard works too — type numbers with + − × ÷ and press Enter for =. Percent works like a phone calculator: 15% × 200 = 30.</p>
 <div class="hero-stats">
 <div><strong>150</strong> calculators</div>
@@ -247,12 +253,6 @@
 
 <section class="block" id="all-calculators">
 <div class="section-head"><div><h2>All 150 calculators</h2><p id="all-count">150 of 150 calculators</p></div></div>
-<div class="search-box" style="margin:0 0 22px">
-<label class="sr-only" for="calc-search" style="position:absolute;left:-9999px">Search calculators</label>
-<input id="calc-search" type="search" placeholder="Search 150+ calculators… try “percentage” or “loan”" autocomplete="off" aria-label="Search calculators">
-<span class="search-icon" aria-hidden="true">⌕</span>
-<div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
-</div>
 <div class="chips" role="group" aria-label="Filter by category">
 <button type="button" class="chip" data-cat-filter="all" aria-pressed="true">All</button>
 <button type="button" class="chip" data-cat-filter="math" aria-pressed="false">Math</button><button type="button" class="chip" data-cat-filter="finance" aria-pressed="false">Finance</button><button type="button" class="chip" data-cat-filter="health" aria-pressed="false">Health &amp; Fitness</button><button type="button" class="chip" data-cat-filter="age-date" aria-pressed="false">Age &amp; Date</button><button type="button" class="chip" data-cat-filter="education" aria-pressed="false">Education</button><button type="button" class="chip" data-cat-filter="business" aria-pressed="false">Business</button><button type="button" class="chip" data-cat-filter="construction" aria-pressed="false">Construction &amp; Home</button><button type="button" class="chip" data-cat-filter="conversion" aria-pressed="false">Unit Converters</button><button type="button" class="chip" data-cat-filter="automotive" aria-pressed="false">Automotive</button><button type="button" class="chip" data-cat-filter="everyday" aria-pressed="false">Everyday</button><button type="button" class="chip" data-cat-filter="advanced-math" aria-pressed="false">Advanced Math</button><button type="button" class="chip" data-cat-filter="more-tools" aria-pressed="false">More Useful Tools</button><button type="button" class="chip" data-cat-filter="additional" aria-pressed="false">Additional</button>
