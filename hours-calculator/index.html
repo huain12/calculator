@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hours Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Hours worked between a start and end time, minus break minutes. Free, fast and accurate hours calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/hours-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Hours Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Hours worked between a start and end time, minus break minutes. Free, fast and accurate hours calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/hours-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Hours Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Hours worked between a start and end time, minus break minutes. Free, fast and accurate hours calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Hours Calculator","url":"https://huain12.github.io/calculator/hours-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Hours worked between a start and end time, minus break minutes."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Everyday Calculators","item":"https://huain12.github.io/calculator/category/everyday/"},{"@type":"ListItem","position":3,"name":"Hours Calculator","item":"https://huain12.github.io/calculator/hours-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How are overnight shifts handled?","acceptedAnswer":{"@type":"Answer","text":"If the end time is earlier than the start time, it is treated as the next day, so 22:00 to 06:00 is 8 hours."}},{"@type":"Question","name":"Why are decimal hours useful?","acceptedAnswer":{"@type":"Answer","text":"Payroll systems multiply decimal hours by an hourly rate, so 8.5 hours is easier to pay than 8 hours 30 minutes."}},{"@type":"Question","name":"What time format should I use?","acceptedAnswer":{"@type":"Answer","text":"Use 24-hour HH:MM format: 09:00 for 9am and 17:30 for 5:30pm."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/everyday/">Everyday Calculators</a><span aria-hidden="true">›</span>
+<span aria-current="page">Hours Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Everyday Calculators</span>
+<h1>Hours Calculator</h1>
+<p class="lede">Hours worked between a start and end time, minus break minutes.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="hours-calculator">
+<section class="panel" aria-label="Hours Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Hours Calculator works</h2>
+<p>Work out exactly how long a shift lasted, including overnight shifts where the end time falls on the next day. Break minutes are deducted, and the result is shown both as decimal hours for payroll and in hours-and-minutes form.</p>
+<h2>Formula</h2>
+<div class="formula-box">Minutes worked = (end time − start time) − break minutes, adding 24 hours if the end is earlier than the start. Hours = minutes ÷ 60.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Start time:</strong> 09:00</li><li><strong>End time:</strong> 17:30</li><li><strong>Break (minutes):</strong> 30 min</li></ul>
+<p>09:00 to 17:30 is 8.5 hours; minus a 30-minute break gives 8 hours.</p>
+<p>Result: <span class="ex-result">8 hours</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>How are overnight shifts handled?</summary><p>If the end time is earlier than the start time, it is treated as the next day, so 22:00 to 06:00 is 8 hours.</p></details>
+<details><summary>Why are decimal hours useful?</summary><p>Payroll systems multiply decimal hours by an hourly rate, so 8.5 hours is easier to pay than 8 hours 30 minutes.</p></details>
+<details><summary>What time format should I use?</summary><p>Use 24-hour HH:MM format: 09:00 for 9am and 17:30 for 5:30pm.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Everyday Calculators and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="everyday" data-search="minutes calculator everyday calculators minutes calculator, minutes to hours, minutes between times, convert minutes convert minutes to hours and days, or find minutes between two times.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+<h3><a href="../minutes-calculator/">Minutes Calculator</a></h3></div>
+<p>Convert minutes to hours and days, or find minutes between two times.</p>
+<div class="card-meta"><span class="badge">Everyday</span>
+<button type="button" class="fav-btn" data-fav="minutes-calculator" aria-pressed="false" aria-label="Favorite Minutes Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="everyday" data-search="age in days calculator everyday calculators age in days calculator, how many days old am i, days since birth how many days old you are, plus weeks, hours and minutes lived.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+<h3><a href="../age-in-days-calculator/">Age in Days Calculator</a></h3></div>
+<p>How many days old you are, plus weeks, hours and minutes lived.</p>
+<div class="card-meta"><span class="badge">Everyday</span>
+<button type="button" class="fav-btn" data-fav="age-in-days-calculator" aria-pressed="false" aria-label="Favorite Age in Days Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="everyday" data-search="split bill calculator everyday calculators split bill calculator, bill splitter, split the check, tip and split split a restaurant bill and tip evenly between everyone at the table.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+<h3><a href="../split-bill-calculator/">Split Bill Calculator</a></h3></div>
+<p>Split a restaurant bill and tip evenly between everyone at the table.</p>
+<div class="card-meta"><span class="badge">Everyday</span>
+<button type="button" class="fav-btn" data-fav="split-bill-calculator" aria-pressed="false" aria-label="Favorite Split Bill Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="everyday" data-search="percentage increase calculator everyday calculators percentage increase calculator, percent increase, growth rate calculator work out the percentage increase from an original to a new value.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+<h3><a href="../percentage-increase-calculator/">Percentage Increase Calculator</a></h3></div>
+<p>Work out the percentage increase from an original to a new value.</p>
+<div class="card-meta"><span class="badge">Everyday</span>
+<button type="button" class="fav-btn" data-fav="percentage-increase-calculator" aria-pressed="false" aria-label="Favorite Percentage Increase Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="everyday" data-search="percentage decrease calculator everyday calculators percentage decrease calculator, percent decrease, percent drop calculator work out the percentage decrease from an original to a new value.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+<h3><a href="../percentage-decrease-calculator/">Percentage Decrease Calculator</a></h3></div>
+<p>Work out the percentage decrease from an original to a new value.</p>
+<div class="card-meta"><span class="badge">Everyday</span>
+<button type="button" class="fav-btn" data-fav="percentage-decrease-calculator" aria-pressed="false" aria-label="Favorite Percentage Decrease Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="everyday" data-search="sale price calculator everyday calculators sale price calculator, discount calculator, price after discount and tax final price after a percentage discount, with optional sales tax.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+<h3><a href="../sale-price-calculator/">Sale Price Calculator</a></h3></div>
+<p>Final price after a percentage discount, with optional sales tax.</p>
+<div class="card-meta"><span class="badge">Everyday</span>
+<button type="button" class="fav-btn" data-fav="sale-price-calculator" aria-pressed="false" aria-label="Favorite Sale Price Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-j.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
