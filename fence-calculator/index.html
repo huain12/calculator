@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fence Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Work out how many fence posts and panels you need for a run, and the panel cost. Free, fast and accurate fence calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/fence-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Fence Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Work out how many fence posts and panels you need for a run, and the panel cost. Free, fast and accurate fence calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/fence-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fence Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Work out how many fence posts and panels you need for a run, and the panel cost. Free, fast and accurate fence calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Fence Calculator","url":"https://huain12.github.io/calculator/fence-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out how many fence posts and panels you need for a run, and the panel cost."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Additional Calculators","item":"https://huain12.github.io/calculator/category/additional/"},{"@type":"ListItem","position":3,"name":"Fence Calculator","item":"https://huain12.github.io/calculator/fence-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why one more post than sections?","acceptedAnswer":{"@type":"Answer","text":"Each section sits between two posts and neighbouring sections share a post, so a run of 8 sections needs 9 posts."}},{"@type":"Question","name":"What about corners and gates?","acceptedAnswer":{"@type":"Answer","text":"Corners need a post at the turn and gates need their own posts, so add those on top of this straight-run estimate."}},{"@type":"Question","name":"Should I buy spare panels?","acceptedAnswer":{"@type":"Answer","text":"One spare is wise in case a panel is damaged or a cut goes wrong."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/additional/">Additional Calculators</a><span aria-hidden="true">›</span>
+<span aria-current="page">Fence Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Additional Calculators</span>
+<h1>Fence Calculator</h1>
+<p class="lede">Work out how many fence posts and panels you need for a run, and the panel cost.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="fence-calculator">
+<section class="panel" aria-label="Fence Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Fence Calculator works</h2>
+<p>A straight fence needs one more post than the number of sections between them, because both ends need a post. Panels are rounded up since you cannot buy part of a panel, and the actual spacing row shows the even spacing that results from fitting whole sections into your run.</p>
+<h2>Formula</h2>
+<div class="formula-box">Sections = length ÷ post spacing, rounded up. Posts = sections + 1. Panels = length ÷ panel length, rounded up.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Fence length:</strong> 20 m</li><li><strong>Post spacing:</strong> 2.5 m</li><li><strong>Panel length:</strong> 2.5 m</li><li><strong>Price per panel (optional):</strong> 50 $</li></ul>
+<p>20 m ÷ 2.5 m = 8 sections, so 9 posts and 8 panels; at $50 each the panels cost $400.00.</p>
+<p>Result: <span class="ex-result">8 panels</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Why one more post than sections?</summary><p>Each section sits between two posts and neighbouring sections share a post, so a run of 8 sections needs 9 posts.</p></details>
+<details><summary>What about corners and gates?</summary><p>Corners need a post at the turn and gates need their own posts, so add those on top of this straight-run estimate.</p></details>
+<details><summary>Should I buy spare panels?</summary><p>One spare is wise in case a panel is damaged or a cut goes wrong.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Additional Calculators and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="additional" data-search="gravel calculator additional calculators gravel calculator, gravel tonnes calculator, gravel volume, aggregate calculator estimate gravel volume and weight in tonnes for an area and depth, plus bag count.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="../gravel-calculator/">Gravel Calculator</a></h3></div>
+<p>Estimate gravel volume and weight in tonnes for an area and depth, plus bag count.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="gravel-calculator" aria-pressed="false" aria-label="Favorite Gravel Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="mulch calculator additional calculators mulch calculator, mulch bags needed, mulch volume calculator work out mulch volume and how many bags you need for a bed at a chosen depth.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="../mulch-calculator/">Mulch Calculator</a></h3></div>
+<p>Work out mulch volume and how many bags you need for a bed at a chosen depth.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="mulch-calculator" aria-pressed="false" aria-label="Favorite Mulch Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="pay raise calculator additional calculators pay raise calculator, salary increase calculator, raise percentage see your new salary after a raise given as a percentage or a fixed amount.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="../pay-raise-calculator/">Pay Raise Calculator</a></h3></div>
+<p>See your new salary after a raise given as a percentage or a fixed amount.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="pay-raise-calculator" aria-pressed="false" aria-label="Favorite Pay Raise Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="salary to hourly calculator additional calculators salary to hourly calculator, annual salary to hourly rate, convert salary convert an annual salary into hourly, daily, weekly and monthly pay rates.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a></h3></div>
+<p>Convert an annual salary into hourly, daily, weekly and monthly pay rates.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="salary-to-hourly-calculator" aria-pressed="false" aria-label="Favorite Salary to Hourly Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="hourly to annual salary calculator additional calculators hourly to salary calculator, hourly wage to annual, convert hourly pay convert an hourly wage into weekly, monthly and annual salary equivalents.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="../hourly-to-annual-salary-calculator/">Hourly to Annual Salary Calculator</a></h3></div>
+<p>Convert an hourly wage into weekly, monthly and annual salary equivalents.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="hourly-to-annual-salary-calculator" aria-pressed="false" aria-label="Favorite Hourly to Annual Salary Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="additional" data-search="cagr calculator additional calculators cagr calculator, compound annual growth rate, investment growth rate find the compound annual growth rate between a starting and ending value over years.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span>
+<h3><a href="../cagr-calculator/">CAGR Calculator</a></h3></div>
+<p>Find the compound annual growth rate between a starting and ending value over years.</p>
+<div class="card-meta"><span class="badge">Additional</span>
+<button type="button" class="fav-btn" data-fav="cagr-calculator" aria-pressed="false" aria-label="Favorite CAGR Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-m.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
