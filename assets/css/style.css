@@ -250,3 +250,85 @@ input[type="date"]{font-family:inherit}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ===== Homepage premium scientific calculator ===== */
+.sci-hero{padding:52px 0 34px;text-align:center;position:relative;overflow:hidden;background:
+  radial-gradient(760px 380px at 18% -60px,color-mix(in srgb,var(--accent) 26%,transparent),transparent 70%),
+  radial-gradient(760px 380px at 84% -40px,color-mix(in srgb,var(--accent-2) 24%,transparent),transparent 70%)}
+.sci-hero h1{font-size:clamp(2.1rem,5.4vw,3.4rem);line-height:1.12;margin:0 0 12px;letter-spacing:-.02em}
+.sci-hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sci-sub{color:var(--muted);font-size:1.13rem;max-width:700px;margin:0 auto 30px}
+.sci-calc{max-width:920px;margin:0 auto;text-align:left;border-radius:28px;padding:clamp(16px,3vw,28px);
+  background:color-mix(in srgb,var(--surface) 68%,transparent);
+  -webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);
+  border:1px solid color-mix(in srgb,var(--border) 65%,#ffffff55);
+  box-shadow:0 24px 60px rgba(15,27,45,.16),inset 0 1px 0 rgba(255,255,255,.35)}
+html[data-theme="dark"] .sci-calc{background:color-mix(in srgb,var(--surface) 58%,transparent);
+  border-color:rgba(255,255,255,.14);
+  box-shadow:0 24px 70px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.04),inset 0 1px 0 rgba(255,255,255,.12),0 18px 50px color-mix(in srgb,var(--accent) 22%,transparent)}
+.sci-display{background:color-mix(in srgb,var(--bg) 62%,transparent);border:1px solid var(--border);
+  border-radius:18px;padding:16px 20px 14px;margin-bottom:14px;text-align:right;overflow:hidden}
+html[data-theme="dark"] .sci-display{background:rgba(4,10,22,.55);border-color:rgba(255,255,255,.09)}
+.sci-display-top{display:flex;align-items:center;gap:12px;min-height:1.7em}
+.sci-mode{flex:none;font-size:.72rem;font-weight:800;letter-spacing:.1em;color:var(--accent);
+  background:var(--accent-soft);border-radius:999px;padding:3px 10px}
+.sci-expr{flex:1;color:var(--muted);font-size:1.06rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sci-value{font-size:clamp(2.5rem,7.5vw,3.7rem);font-weight:800;line-height:1.15;letter-spacing:-.01em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sci-value-error{color:var(--danger)}
+.sci-error{color:var(--danger);font-weight:600;font-size:.95rem;margin-top:4px}
+.sci-toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.sci-tool{border:1.5px solid var(--border);background:color-mix(in srgb,var(--surface-2) 75%,transparent);
+  color:var(--text);font-weight:700;font-size:.9rem;padding:8px 15px;border-radius:999px;cursor:pointer;
+  transition:transform .12s ease,border-color .12s ease,color .12s ease}
+.sci-tool:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.sci-tool:active{transform:scale(.96)}
+.sci-tool[aria-expanded="true"]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.sci-precision{margin-left:auto;color:var(--muted);font-size:.9rem;font-weight:600;
+  display:flex;align-items:center;gap:8px}
+.sci-precision select{padding:7px 10px;border-radius:999px;border:1.5px solid var(--border);
+  background:var(--surface);color:var(--text);font-weight:600}
+.sci-pads{display:grid;grid-template-columns:1.04fr .96fr;gap:18px;align-items:stretch}
+.sci-panel,.sci-main{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.sci-panel-closed{display:none}
+.sci-fx-closed .sci-pads{grid-template-columns:minmax(0,480px);justify-content:center}
+.sci-key{min-height:58px;padding:8px 2px;font-size:1.18rem;font-weight:700;border-radius:16px;cursor:pointer;
+  border:1px solid var(--border);color:var(--text);
+  background:color-mix(in srgb,var(--surface-2) 78%,transparent);
+  box-shadow:0 2px 6px rgba(15,27,45,.07),inset 0 1px 0 rgba(255,255,255,.3);
+  transition:transform .1s ease,border-color .12s ease,color .12s ease,background .12s ease;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none}
+html[data-theme="dark"] .sci-key{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1);
+  box-shadow:0 2px 8px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.09)}
+.sci-key:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.sci-key:active{transform:scale(.94)}
+.sci-panel .sci-key{min-height:52px;font-size:.99rem;color:var(--muted);font-weight:600}
+.sci-panel .sci-key:hover{color:var(--accent)}
+.sci-key.op{color:var(--accent);font-size:1.3rem}
+.sci-key.danger{color:var(--danger)}
+.sci-key.eq{grid-row:span 2;background:var(--grad);color:#fff;border-color:transparent;font-size:1.55rem;
+  box-shadow:0 10px 24px color-mix(in srgb,var(--accent) 45%,transparent)}
+.sci-key.eq:hover{color:#fff;opacity:.94}
+.sci-key.angle-key{color:var(--accent);font-weight:800;letter-spacing:.06em}
+.sci-history{margin-top:16px;border-top:1px solid var(--border);padding-top:14px}
+.sci-history-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sci-history-head h2{font-size:1.05rem;margin:0}
+.sci-history-list{list-style:none;margin:10px 0 0;padding:0;max-height:264px;overflow-y:auto}
+.sci-history-item{display:flex;justify-content:space-between;gap:18px;width:100%;text-align:right;
+  background:none;border:none;border-bottom:1px solid var(--border);cursor:pointer;
+  padding:10px 4px;font-size:.98rem;color:var(--text);border-radius:8px}
+.sci-history-item:hover{background:var(--surface-2)}
+.sci-history-expr{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sci-history-result{font-weight:800;flex:none}
+.sci-hint{color:var(--muted);font-size:.92rem;margin:18px auto 0;max-width:640px}
+.sci-hero .hero-stats{margin-top:22px}
+@media (max-width:720px){
+  .sci-hero{padding:38px 0 26px}
+  .sci-pads{grid-template-columns:minmax(0,1fr);gap:12px}
+  .sci-fx-closed .sci-pads{grid-template-columns:minmax(0,1fr)}
+  .sci-key{min-height:56px;font-size:1.12rem;border-radius:14px}
+  .sci-panel .sci-key{min-height:50px;font-size:.94rem}
+  .sci-precision{margin-left:0}
+  .sci-display{padding:14px 16px 12px}
+}
+html[data-theme="dark"] .sci-key.eq{background:var(--grad);border-color:transparent}
