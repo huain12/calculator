@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pythagorean Theorem Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Find the hypotenuse or a missing leg of a right triangle, plus its area and perimeter. Free, fast and accurate pythagorean theorem calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/pythagorean-theorem-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Pythagorean Theorem Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Find the hypotenuse or a missing leg of a right triangle, plus its area and perimeter. Free, fast and accurate pythagorean theorem calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/pythagorean-theorem-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pythagorean Theorem Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Find the hypotenuse or a missing leg of a right triangle, plus its area and perimeter. Free, fast and accurate pythagorean theorem calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Pythagorean Theorem Calculator","url":"https://huain12.github.io/calculator/pythagorean-theorem-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Find the hypotenuse or a missing leg of a right triangle, plus its area and perimeter."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Advanced Math","item":"https://huain12.github.io/calculator/category/advanced-math/"},{"@type":"ListItem","position":3,"name":"Pythagorean Theorem Calculator","item":"https://huain12.github.io/calculator/pythagorean-theorem-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this work for any triangle?","acceptedAnswer":{"@type":"Answer","text":"Only right-angled triangles. For other triangles you need the law of cosines instead."}},{"@type":"Question","name":"Why must the hypotenuse be the longest side?","acceptedAnswer":{"@type":"Answer","text":"Because c² = a² + b² is larger than either a² or b² alone, so c is longer than each leg."}},{"@type":"Question","name":"What are Pythagorean triples?","acceptedAnswer":{"@type":"Answer","text":"Whole-number side sets like 3-4-5 or 5-12-13 that satisfy a² + b² = c² exactly."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/advanced-math/">Advanced Math</a><span aria-hidden="true">›</span>
+<span aria-current="page">Pythagorean Theorem Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Advanced Math</span>
+<h1>Pythagorean Theorem Calculator</h1>
+<p class="lede">Find the hypotenuse or a missing leg of a right triangle, plus its area and perimeter.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="pythagorean-theorem-calculator">
+<section class="panel" aria-label="Pythagorean Theorem Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Pythagorean Theorem Calculator works</h2>
+<p>In a right-angled triangle the square of the hypotenuse equals the sum of the squares of the two legs. Use hypotenuse mode when you know both legs, or leg mode when you know the hypotenuse and one leg — for example to find how far a ladder foot sits from a wall.</p>
+<h2>Formula</h2>
+<div class="formula-box">a² + b² = c², so c = √(a² + b²) and a missing leg is √(c² − a²). Area = a × b ÷ 2.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Find:</strong> Hypotenuse from legs a and b</li><li><strong>Leg a:</strong> 3</li><li><strong>Leg b (hypotenuse mode):</strong> 4</li></ul>
+<p>c = √(3² + 4²) = √(9 + 16) = √25 = 5, the classic 3-4-5 triangle.</p>
+<p>Result: <span class="ex-result">5</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Does this work for any triangle?</summary><p>Only right-angled triangles. For other triangles you need the law of cosines instead.</p></details>
+<details><summary>Why must the hypotenuse be the longest side?</summary><p>Because c² = a² + b² is larger than either a² or b² alone, so c is longer than each leg.</p></details>
+<details><summary>What are Pythagorean triples?</summary><p>Whole-number side sets like 3-4-5 or 5-12-13 that satisfy a² + b² = c² exactly.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Advanced Math and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="advanced-math" data-search="trigonometry calculator advanced math trigonometry calculator, sin cos tan calculator, csc sec cot, trig functions enter an angle in degrees to get sin, cos, tan, csc, sec and cot values instantly.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../trigonometry-calculator/">Trigonometry Calculator</a></h3></div>
+<p>Enter an angle in degrees to get sin, cos, tan, csc, sec and cot values instantly.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="trigonometry-calculator" aria-pressed="false" aria-label="Favorite Trigonometry Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="coordinate distance calculator advanced math distance calculator points, midpoint calculator, slope calculator, coordinate geometry find the distance, midpoint and slope between two points on a coordinate plane.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../coordinate-distance-calculator/">Coordinate Distance Calculator</a></h3></div>
+<p>Find the distance, midpoint and slope between two points on a coordinate plane.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="coordinate-distance-calculator" aria-pressed="false" aria-label="Favorite Coordinate Distance Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="quadratic equation calculator advanced math quadratic equation calculator, quadratic formula, discriminant, roots calculator solve ax² + bx + c = 0 and see the discriminant and both roots, including complex roots.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../quadratic-equation-calculator/">Quadratic Equation Calculator</a></h3></div>
+<p>Solve ax² + bx + c = 0 and see the discriminant and both roots, including complex roots.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="quadratic-equation-calculator" aria-pressed="false" aria-label="Favorite Quadratic Equation Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="equation solver advanced math equation solver, linear equation solver, simultaneous equations, solve for x and y solve a linear equation ax + b = c or a pair of two-variable equations step by step.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../equation-solver/">Equation Solver</a></h3></div>
+<p>Solve a linear equation ax + b = c or a pair of two-variable equations step by step.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="equation-solver" aria-pressed="false" aria-label="Favorite Equation Solver">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="matrix calculator advanced math matrix calculator, 2x2 matrix inverse, determinant calculator, transpose, trace find the determinant, inverse, transpose or trace of a 2×2 matrix instantly.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../matrix-calculator/">Matrix Calculator</a></h3></div>
+<p>Find the determinant, inverse, transpose or trace of a 2×2 matrix instantly.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="matrix-calculator" aria-pressed="false" aria-label="Favorite Matrix Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="permutation calculator advanced math permutation calculator, npr calculator, permutations, arrangements calculate npr — the number of ordered arrangements of r items chosen from n.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../permutation-calculator/">Permutation Calculator</a></h3></div>
+<p>Calculate nPr — the number of ordered arrangements of r items chosen from n.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="permutation-calculator" aria-pressed="false" aria-label="Favorite Permutation Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-k.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
