@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probability Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Turn favorable and total outcomes into a probability percentage, odds and complement. Free, fast and accurate probability calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/probability-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Probability Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Turn favorable and total outcomes into a probability percentage, odds and complement. Free, fast and accurate probability calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/probability-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Probability Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Turn favorable and total outcomes into a probability percentage, odds and complement. Free, fast and accurate probability calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Probability Calculator","url":"https://huain12.github.io/calculator/probability-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Turn favorable and total outcomes into a probability percentage, odds and complement."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Advanced Math","item":"https://huain12.github.io/calculator/category/advanced-math/"},{"@type":"ListItem","position":3,"name":"Probability Calculator","item":"https://huain12.github.io/calculator/probability-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the complement of an event?","acceptedAnswer":{"@type":"Answer","text":"The probability that the event does not happen. An event with 25% probability has a 75% complement."}},{"@type":"Question","name":"How are odds different from probability?","acceptedAnswer":{"@type":"Answer","text":"Odds compare favorable to unfavorable outcomes (1 : 3), while probability compares favorable to the total (1 out of 4, or 25%)."}},{"@type":"Question","name":"Can probability be more than 100%?","acceptedAnswer":{"@type":"Answer","text":"No. A probability is always between 0% (impossible) and 100% (certain)."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/advanced-math/">Advanced Math</a><span aria-hidden="true">›</span>
+<span aria-current="page">Probability Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Advanced Math</span>
+<h1>Probability Calculator</h1>
+<p class="lede">Turn favorable and total outcomes into a probability percentage, odds and complement.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="probability-calculator">
+<section class="panel" aria-label="Probability Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Probability Calculator works</h2>
+<p>If an event can happen in some of the equally likely outcomes, its probability is the favorable count divided by the total count. The calculator also shows the odds in favor and the complement — the probability the event does not happen — which always add up with the main probability to 100%.</p>
+<h2>Formula</h2>
+<div class="formula-box">Probability = favorable outcomes ÷ total outcomes. Multiply by 100 for a percentage. The complement is 1 minus the probability.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Favorable outcomes:</strong> 1</li><li><strong>Total possible outcomes:</strong> 4</li></ul>
+<p>1 favorable outcome out of 4 total gives 1 ÷ 4 = 0.25, which is 25%.</p>
+<p>Result: <span class="ex-result">25%</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>What is the complement of an event?</summary><p>The probability that the event does not happen. An event with 25% probability has a 75% complement.</p></details>
+<details><summary>How are odds different from probability?</summary><p>Odds compare favorable to unfavorable outcomes (1 : 3), while probability compares favorable to the total (1 out of 4, or 25%).</p></details>
+<details><summary>Can probability be more than 100%?</summary><p>No. A probability is always between 0% (impossible) and 100% (certain).</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Advanced Math and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="advanced-math" data-search="combination calculator advanced math combination calculator, ncr calculator, combinations, choose calculator calculate ncr — the number of ways to choose r items from n when order does not matter.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../combination-calculator/">Combination Calculator</a></h3></div>
+<p>Calculate nCr — the number of ways to choose r items from n when order does not matter.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="combination-calculator" aria-pressed="false" aria-label="Favorite Combination Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="permutation calculator advanced math permutation calculator, npr calculator, permutations, arrangements calculate npr — the number of ordered arrangements of r items chosen from n.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../permutation-calculator/">Permutation Calculator</a></h3></div>
+<p>Calculate nPr — the number of ordered arrangements of r items chosen from n.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="permutation-calculator" aria-pressed="false" aria-label="Favorite Permutation Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="quadratic equation calculator advanced math quadratic equation calculator, quadratic formula, discriminant, roots calculator solve ax² + bx + c = 0 and see the discriminant and both roots, including complex roots.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../quadratic-equation-calculator/">Quadratic Equation Calculator</a></h3></div>
+<p>Solve ax² + bx + c = 0 and see the discriminant and both roots, including complex roots.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="quadratic-equation-calculator" aria-pressed="false" aria-label="Favorite Quadratic Equation Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="equation solver advanced math equation solver, linear equation solver, simultaneous equations, solve for x and y solve a linear equation ax + b = c or a pair of two-variable equations step by step.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../equation-solver/">Equation Solver</a></h3></div>
+<p>Solve a linear equation ax + b = c or a pair of two-variable equations step by step.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="equation-solver" aria-pressed="false" aria-label="Favorite Equation Solver">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="matrix calculator advanced math matrix calculator, 2x2 matrix inverse, determinant calculator, transpose, trace find the determinant, inverse, transpose or trace of a 2×2 matrix instantly.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../matrix-calculator/">Matrix Calculator</a></h3></div>
+<p>Find the determinant, inverse, transpose or trace of a 2×2 matrix instantly.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="matrix-calculator" aria-pressed="false" aria-label="Favorite Matrix Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="advanced-math" data-search="pythagorean theorem calculator advanced math pythagorean theorem calculator, hypotenuse calculator, right triangle, a2 b2 c2 find the hypotenuse or a missing leg of a right triangle, plus its area and perimeter.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H8l6 7-6 7h10"/></svg></span>
+<h3><a href="../pythagorean-theorem-calculator/">Pythagorean Theorem Calculator</a></h3></div>
+<p>Find the hypotenuse or a missing leg of a right triangle, plus its area and perimeter.</p>
+<div class="card-meta"><span class="badge">Advanced Math</span>
+<button type="button" class="fav-btn" data-fav="pythagorean-theorem-calculator" aria-pressed="false" aria-label="Favorite Pythagorean Theorem Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-k.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
