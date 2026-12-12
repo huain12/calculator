@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tire Size Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Work out tire sidewall, overall diameter and circumference, and compare sizes. Free, fast and accurate tire size calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/tire-size-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Tire Size Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Work out tire sidewall, overall diameter and circumference, and compare sizes. Free, fast and accurate tire size calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/tire-size-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tire Size Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Work out tire sidewall, overall diameter and circumference, and compare sizes. Free, fast and accurate tire size calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Tire Size Calculator","url":"https://huain12.github.io/calculator/tire-size-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out tire sidewall, overall diameter and circumference, and compare sizes."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Automotive","item":"https://huain12.github.io/calculator/category/automotive/"},{"@type":"ListItem","position":3,"name":"Tire Size Calculator","item":"https://huain12.github.io/calculator/tire-size-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What do the numbers on a tire mean?","acceptedAnswer":{"@type":"Answer","text":"205/55 R16 means 205 mm wide, sidewall height 55% of the width, radial construction, fitting a 16 inch rim."}},{"@type":"Question","name":"How much diameter change is acceptable?","acceptedAnswer":{"@type":"Answer","text":"Many fitters keep within about 3% of the original diameter. Bigger changes affect speedometer reading, gearing and clearance."}},{"@type":"Question","name":"Does a bigger rim always mean a bigger tire?","acceptedAnswer":{"@type":"Answer","text":"No. Larger rims usually pair with lower-profile tires, keeping overall diameter nearly the same."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/automotive/">Automotive</a><span aria-hidden="true">›</span>
+<span aria-current="page">Tire Size Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Automotive</span>
+<h1>Tire Size Calculator</h1>
+<p class="lede">Work out tire sidewall, overall diameter and circumference, and compare sizes.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="tire-size-calculator">
+<section class="panel" aria-label="Tire Size Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Tire Size Calculator works</h2>
+<p>Tire codes hide the real diameter: a wider tire with a lower profile on a bigger rim can end up the same overall size. This calculator decodes width, aspect ratio and rim into sidewall height, diameter and circumference, and compares a second size so speedometer error stays small.</p>
+<h2>Formula</h2>
+<div class="formula-box">Sidewall = width × aspect ratio ÷ 100. Diameter = rim (inches × 25.4) + 2 × sidewall. Circumference = π × diameter. A 205/55 R16 tire is 205 mm wide, 55% aspect, on a 16 inch rim.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Tire width:</strong> 205 mm</li><li><strong>Aspect ratio:</strong> 55 %</li><li><strong>Rim diameter:</strong> 16 inches</li><li><strong>Compare width (optional):</strong> 225 mm</li><li><strong>Compare aspect ratio (optional):</strong> 45 %</li><li><strong>Compare rim diameter (optional):</strong> 17 inches</li></ul>
+<p>A 205/55 R16 has a sidewall of 205 × 55% = 112.75 mm. Diameter = 16 × 25.4 + 2 × 112.75 = 631.9 mm. A 225/45 R17 is 634.3 mm, only +0.38% different.</p>
+<p>Result: <span class="ex-result">631.9 mm</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>What do the numbers on a tire mean?</summary><p>205/55 R16 means 205 mm wide, sidewall height 55% of the width, radial construction, fitting a 16 inch rim.</p></details>
+<details><summary>How much diameter change is acceptable?</summary><p>Many fitters keep within about 3% of the original diameter. Bigger changes affect speedometer reading, gearing and clearance.</p></details>
+<details><summary>Does a bigger rim always mean a bigger tire?</summary><p>No. Larger rims usually pair with lower-profile tires, keeping overall diameter nearly the same.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Automotive and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="automotive" data-search="speed calculator automotive speed calculator, average speed, km/h calculator, distance time speed calculate average speed in km/h, mph and m/s from distance and time taken.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.6-5.2A2 2 0 0 1 8.5 9.5h7a2 2 0 0 1 1.9 1.3L19 16"/><rect x="3.5" y="16" width="17" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.4"/><circle cx="16.5" cy="20" r="1.4"/></svg></span>
+<h3><a href="../speed-calculator/">Speed Calculator</a></h3></div>
+<p>Calculate average speed in km/h, mph and m/s from distance and time taken.</p>
+<div class="card-meta"><span class="badge">Automotive</span>
+<button type="button" class="fav-btn" data-fav="speed-calculator" aria-pressed="false" aria-label="Favorite Speed Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="automotive" data-search="distance calculator automotive distance calculator, speed time distance, how far, km calculator calculate distance travelled from speed and time, in kilometres and miles.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.6-5.2A2 2 0 0 1 8.5 9.5h7a2 2 0 0 1 1.9 1.3L19 16"/><rect x="3.5" y="16" width="17" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.4"/><circle cx="16.5" cy="20" r="1.4"/></svg></span>
+<h3><a href="../distance-calculator/">Distance Calculator</a></h3></div>
+<p>Calculate distance travelled from speed and time, in kilometres and miles.</p>
+<div class="card-meta"><span class="badge">Automotive</span>
+<button type="button" class="fav-btn" data-fav="distance-calculator" aria-pressed="false" aria-label="Favorite Distance Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="automotive" data-search="running cost calculator automotive car running costs, cost per km, annual car cost, cost of owning a car add fuel, insurance, maintenance and tax into annual, monthly and per-km car costs.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.6-5.2A2 2 0 0 1 8.5 9.5h7a2 2 0 0 1 1.9 1.3L19 16"/><rect x="3.5" y="16" width="17" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.4"/><circle cx="16.5" cy="20" r="1.4"/></svg></span>
+<h3><a href="../running-cost-calculator/">Running Cost Calculator</a></h3></div>
+<p>Add fuel, insurance, maintenance and tax into annual, monthly and per-km car costs.</p>
+<div class="card-meta"><span class="badge">Automotive</span>
+<button type="button" class="fav-btn" data-fav="running-cost-calculator" aria-pressed="false" aria-label="Favorite Running Cost Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="automotive" data-search="fuel cost calculator automotive fuel cost calculator, trip fuel cost, petrol cost per trip, litres needed work out litres of fuel and total cost for a trip from distance and consumption.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.6-5.2A2 2 0 0 1 8.5 9.5h7a2 2 0 0 1 1.9 1.3L19 16"/><rect x="3.5" y="16" width="17" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.4"/><circle cx="16.5" cy="20" r="1.4"/></svg></span>
+<h3><a href="../fuel-cost-calculator/">Fuel Cost Calculator</a></h3></div>
+<p>Work out litres of fuel and total cost for a trip from distance and consumption.</p>
+<div class="card-meta"><span class="badge">Automotive</span>
+<button type="button" class="fav-btn" data-fav="fuel-cost-calculator" aria-pressed="false" aria-label="Favorite Fuel Cost Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="automotive" data-search="fuel efficiency calculator automotive fuel efficiency calculator, l/100km calculator, km per litre, mpg calculator convert distance and fuel used into l/100km, km per litre and mpg (us).">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.6-5.2A2 2 0 0 1 8.5 9.5h7a2 2 0 0 1 1.9 1.3L19 16"/><rect x="3.5" y="16" width="17" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.4"/><circle cx="16.5" cy="20" r="1.4"/></svg></span>
+<h3><a href="../fuel-efficiency-calculator/">Fuel Efficiency Calculator</a></h3></div>
+<p>Convert distance and fuel used into L/100km, km per litre and mpg (US).</p>
+<div class="card-meta"><span class="badge">Automotive</span>
+<button type="button" class="fav-btn" data-fav="fuel-efficiency-calculator" aria-pressed="false" aria-label="Favorite Fuel Efficiency Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="automotive" data-search="mileage calculator automotive mileage calculator, km per litre, odometer fuel economy, car mileage calculate km per litre and l/100km from odometer readings and fuel filled.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16l1.6-5.2A2 2 0 0 1 8.5 9.5h7a2 2 0 0 1 1.9 1.3L19 16"/><rect x="3.5" y="16" width="17" height="4" rx="1"/><circle cx="7.5" cy="20" r="1.4"/><circle cx="16.5" cy="20" r="1.4"/></svg></span>
+<h3><a href="../mileage-calculator/">Mileage Calculator</a></h3></div>
+<p>Calculate km per litre and L/100km from odometer readings and fuel filled.</p>
+<div class="card-meta"><span class="badge">Automotive</span>
+<button type="button" class="fav-btn" data-fav="mileage-calculator" aria-pressed="false" aria-label="Favorite Mileage Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-i.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
