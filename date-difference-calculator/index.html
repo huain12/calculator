@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date Difference Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Find the difference between two dates in years, months, days, weeks, and total days. Free, fast and accurate date difference calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/date-difference-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Date Difference Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Find the difference between two dates in years, months, days, weeks, and total days. Free, fast and accurate date difference calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/date-difference-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Date Difference Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Find the difference between two dates in years, months, days, weeks, and total days. Free, fast and accurate date difference calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Date Difference Calculator","url":"https://huain12.github.io/calculator/date-difference-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Find the difference between two dates in years, months, days, weeks, and total days."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Age & Date","item":"https://huain12.github.io/calculator/category/age-date/"},{"@type":"ListItem","position":3,"name":"Date Difference Calculator","item":"https://huain12.github.io/calculator/date-difference-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the count include both end dates?","acceptedAnswer":{"@type":"Answer","text":"No, it measures elapsed time. The same start and end date gives zero days; add one if you need an inclusive count."}},{"@type":"Question","name":"Why can months look uneven?","acceptedAnswer":{"@type":"Answer","text":"Calendar months have 28 to 31 days, so the months figure follows real month lengths rather than 30-day blocks."}},{"@type":"Question","name":"What happens if the end date is earlier?","acceptedAnswer":{"@type":"Answer","text":"The calculator asks you to swap the dates, so the result is always a positive duration."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/age-date/">Age &amp; Date</a><span aria-hidden="true">›</span>
+<span aria-current="page">Date Difference Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Age &amp; Date</span>
+<h1>Date Difference Calculator</h1>
+<p class="lede">Find the difference between two dates in years, months, days, weeks, and total days.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="date-difference-calculator">
+<section class="panel" aria-label="Date Difference Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Date Difference Calculator works</h2>
+<p>Use this to measure how long a project, contract, or relationship has lasted in calendar terms. The years-months-days figure follows anniversaries, while total days and weeks give the same gap in fixed units.</p>
+<h2>Formula</h2>
+<div class="formula-box">Whole years and months are counted from the start date anniversary, then remaining days. Total days is the exact calendar day count, including leap days.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Start date:</strong> 2026-01-01</li><li><strong>End date:</strong> 2026-12-12</li></ul>
+<p>1 January to 1 December 2026 is 11 months, plus 11 days to 12 December — 345 days in total.</p>
+<p>Result: <span class="ex-result">0 years, 11 months, 11 days</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Does the count include both end dates?</summary><p>No, it measures elapsed time. The same start and end date gives zero days; add one if you need an inclusive count.</p></details>
+<details><summary>Why can months look uneven?</summary><p>Calendar months have 28 to 31 days, so the months figure follows real month lengths rather than 30-day blocks.</p></details>
+<details><summary>What happens if the end date is earlier?</summary><p>The calculator asks you to swap the dates, so the result is always a positive duration.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Age &amp; Date and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="age-date" data-search="days between dates calculator age &amp; date days between dates, how many days until, day counter count the exact number of days between two dates, with an inclusive option.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg></span>
+<h3><a href="../days-between-dates-calculator/">Days Between Dates Calculator</a></h3></div>
+<p>Count the exact number of days between two dates, with an inclusive option.</p>
+<div class="card-meta"><span class="badge">Age &amp; Date</span>
+<button type="button" class="fav-btn" data-fav="days-between-dates-calculator" aria-pressed="false" aria-label="Favorite Days Between Dates Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="age-date" data-search="age calculator age &amp; date age calculator, exact age, how old am i, age in days calculate exact age in years, months, and days from a date of birth to any date.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg></span>
+<h3><a href="../age-calculator/">Age Calculator</a></h3></div>
+<p>Calculate exact age in years, months, and days from a date of birth to any date.</p>
+<div class="card-meta"><span class="badge">Age &amp; Date</span>
+<button type="button" class="fav-btn" data-fav="age-calculator" aria-pressed="false" aria-label="Favorite Age Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="age-date" data-search="working days calculator age &amp; date working days calculator, business days between dates, weekdays calculator count monday-to-friday working days between two dates, weekends shown separately.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg></span>
+<h3><a href="../working-days-calculator/">Working Days Calculator</a></h3></div>
+<p>Count Monday-to-Friday working days between two dates, weekends shown separately.</p>
+<div class="card-meta"><span class="badge">Age &amp; Date</span>
+<button type="button" class="fav-btn" data-fav="working-days-calculator" aria-pressed="false" aria-label="Favorite Working Days Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="age-date" data-search="date add/subtract calculator age &amp; date date calculator add days, subtract days from date, date plus 30 days add or subtract a number of days from any date and see the resulting day.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg></span>
+<h3><a href="../date-add-subtract-calculator/">Date Add/Subtract Calculator</a></h3></div>
+<p>Add or subtract a number of days from any date and see the resulting day.</p>
+<div class="card-meta"><span class="badge">Age &amp; Date</span>
+<button type="button" class="fav-btn" data-fav="date-add-subtract-calculator" aria-pressed="false" aria-label="Favorite Date Add/Subtract Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="age-date" data-search="birthday calculator age &amp; date birthday calculator, day of week born, days until birthday, zodiac sign find the day you were born, days until your next birthday, and your zodiac sign.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg></span>
+<h3><a href="../birthday-calculator/">Birthday Calculator</a></h3></div>
+<p>Find the day you were born, days until your next birthday, and your zodiac sign.</p>
+<div class="card-meta"><span class="badge">Age &amp; Date</span>
+<button type="button" class="fav-btn" data-fav="birthday-calculator" aria-pressed="false" aria-label="Favorite Birthday Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="age-date" data-search="time duration calculator age &amp; date time duration calculator, hours between times, time calculator, shift hours calculate the duration between two times, including shifts that cross midnight.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg></span>
+<h3><a href="../time-duration-calculator/">Time Duration Calculator</a></h3></div>
+<p>Calculate the duration between two times, including shifts that cross midnight.</p>
+<div class="card-meta"><span class="badge">Age &amp; Date</span>
+<button type="button" class="fav-btn" data-fav="time-duration-calculator" aria-pressed="false" aria-label="Favorite Time Duration Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-d.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
