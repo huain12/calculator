@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factorial Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Factorial of a whole number from 0 to 170, with neighbouring values. Free, fast and accurate factorial calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/factorial-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Factorial Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Factorial of a whole number from 0 to 170, with neighbouring values. Free, fast and accurate factorial calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/factorial-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Factorial Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Factorial of a whole number from 0 to 170, with neighbouring values. Free, fast and accurate factorial calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Factorial Calculator","url":"https://huain12.github.io/calculator/factorial-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Factorial of a whole number from 0 to 170, with neighbouring values."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Math Calculators","item":"https://huain12.github.io/calculator/category/math/"},{"@type":"ListItem","position":3,"name":"Factorial Calculator","item":"https://huain12.github.io/calculator/factorial-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is 0! equal to 1?","acceptedAnswer":{"@type":"Answer","text":"There is exactly one way to arrange zero items, and the definition keeps formulas such as n! = n × (n − 1)! working."}},{"@type":"Question","name":"How fast do factorials grow?","acceptedAnswer":{"@type":"Answer","text":"Very fast: 10! is 3,628,800 and 20! is about 2.43 × 10^18, far beyond everyday counting."}},{"@type":"Question","name":"Where are factorials used?","acceptedAnswer":{"@type":"Answer","text":"In permutations and combinations, probability, and series expansions such as the one for e^x."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/math/">Math Calculators</a><span aria-hidden="true">›</span>
+<span aria-current="page">Factorial Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Math Calculators</span>
+<h1>Factorial Calculator</h1>
+<p class="lede">Factorial of a whole number from 0 to 170, with neighbouring values.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="factorial-calculator">
+<section class="panel" aria-label="Factorial Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Factorial Calculator works</h2>
+<p>A factorial counts the ways to arrange a set of distinct items: five books can be ordered in 5! = 120 ways. Factorials grow extremely fast, so results above about 15 digits are shown in scientific notation.</p>
+<h2>Formula</h2>
+<div class="formula-box">n! = n × (n − 1) × (n − 2) × … × 2 × 1, with 0! defined as 1.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Whole number (n):</strong> 5</li></ul>
+<p>5! = 5 × 4 × 3 × 2 × 1 = 120.</p>
+<p>Result: <span class="ex-result">120</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Why is 0! equal to 1?</summary><p>There is exactly one way to arrange zero items, and the definition keeps formulas such as n! = n × (n − 1)! working.</p></details>
+<details><summary>How fast do factorials grow?</summary><p>Very fast: 10! is 3,628,800 and 20! is about 2.43 × 10^18, far beyond everyday counting.</p></details>
+<details><summary>Where are factorials used?</summary><p>In permutations and combinations, probability, and series expansions such as the one for e^x.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Math Calculators and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="math" data-search="prime number calculator math calculators prime number calculator, is it prime, prime factors, next prime check whether a number is prime and see its factors and neighbours.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../prime-number-calculator/">Prime Number Calculator</a></h3></div>
+<p>Check whether a number is prime and see its factors and neighbours.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="prime-number-calculator" aria-pressed="false" aria-label="Favorite Prime Number Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="exponent calculator math calculators exponent calculator, power calculator, base to a power, fractional exponents raise a base to any power, including negative and fractional exponents.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../exponent-calculator/">Exponent Calculator</a></h3></div>
+<p>Raise a base to any power, including negative and fractional exponents.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="exponent-calculator" aria-pressed="false" aria-label="Favorite Exponent Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="random number generator math calculators random number generator, random integer, pick a number, rng generate random whole or decimal numbers between any minimum and maximum.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../random-number-generator/">Random Number Generator</a></h3></div>
+<p>Generate random whole or decimal numbers between any minimum and maximum.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="random-number-generator" aria-pressed="false" aria-label="Favorite Random Number Generator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="basic calculator math calculators basic calculator, simple calculator, add subtract multiply divide, online calculator add, subtract, multiply and divide with a simple on-screen keypad.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../basic-calculator/">Basic Calculator</a></h3></div>
+<p>Add, subtract, multiply and divide with a simple on-screen keypad.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="basic-calculator" aria-pressed="false" aria-label="Favorite Basic Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="scientific calculator math calculators scientific calculator, trig calculator, log calculator, square root, powers powers, roots, logarithms, trigonometry and constants on one keypad.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../scientific-calculator/">Scientific Calculator</a></h3></div>
+<p>Powers, roots, logarithms, trigonometry and constants on one keypad.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="scientific-calculator" aria-pressed="false" aria-label="Favorite Scientific Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="percentage calculator math calculators percentage calculator, percent change, what percent of, percent of a number find percentages, percentage change and part-of-whole values instantly.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../percentage-calculator/">Percentage Calculator</a></h3></div>
+<p>Find percentages, percentage change and part-of-whole values instantly.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="percentage-calculator" aria-pressed="false" aria-label="Favorite Percentage Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-a.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
