@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Time Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Plan total study hours from subjects, weekly hours per subject, and weeks. Free, fast and accurate study time calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/study-time-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Study Time Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Plan total study hours from subjects, weekly hours per subject, and weeks. Free, fast and accurate study time calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/study-time-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Study Time Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Plan total study hours from subjects, weekly hours per subject, and weeks. Free, fast and accurate study time calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Study Time Calculator","url":"https://huain12.github.io/calculator/study-time-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Plan total study hours from subjects, weekly hours per subject, and weeks."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Education","item":"https://huain12.github.io/calculator/category/education/"},{"@type":"ListItem","position":3,"name":"Study Time Calculator","item":"https://huain12.github.io/calculator/study-time-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many hours should I study per subject?","acceptedAnswer":{"@type":"Answer","text":"It depends on difficulty and deadlines. Many students plan 2 to 5 hours per subject weekly during term, rising before exams."}},{"@type":"Question","name":"Is the daily average over 5 or 7 days?","acceptedAnswer":{"@type":"Answer","text":"It uses 7 days. If you study only on weekdays, divide the weekly hours by 5 instead."}},{"@type":"Question","name":"Can subjects have different hours?","acceptedAnswer":{"@type":"Answer","text":"This assumes equal time. For uneven plans, run it per subject group or use the weighted average calculator."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/education/">Education</a><span aria-hidden="true">›</span>
+<span aria-current="page">Study Time Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Education</span>
+<h1>Study Time Calculator</h1>
+<p class="lede">Plan total study hours from subjects, weekly hours per subject, and weeks.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="study-time-calculator">
+<section class="panel" aria-label="Study Time Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Study Time Calculator works</h2>
+<p>A realistic study plan starts from the hours you can actually give each subject each week. This turns that weekly commitment into a term total and a daily average, so you can check the plan fits your life before exams approach.</p>
+<h2>Formula</h2>
+<div class="formula-box">Total hours = subjects × hours per subject per week × weeks. Daily average = weekly hours ÷ 7.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Number of subjects:</strong> 5</li><li><strong>Hours per subject per week:</strong> 4 hours</li><li><strong>Number of weeks:</strong> 12 weeks</li></ul>
+<p>5 subjects × 4 hours × 12 weeks = 240 hours in total, which is 20 hours a week.</p>
+<p>Result: <span class="ex-result">240 hours</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>How many hours should I study per subject?</summary><p>It depends on difficulty and deadlines. Many students plan 2 to 5 hours per subject weekly during term, rising before exams.</p></details>
+<details><summary>Is the daily average over 5 or 7 days?</summary><p>It uses 7 days. If you study only on weekdays, divide the weekly hours by 5 instead.</p></details>
+<details><summary>Can subjects have different hours?</summary><p>This assumes equal time. For uneven plans, run it per subject group or use the weighted average calculator.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Education and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="education" data-search="attendance calculator education attendance calculator, attendance percentage, classes needed, bunk calculator check attendance percentage and how many classes you need or can miss.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../attendance-calculator/">Attendance Calculator</a></h3></div>
+<p>Check attendance percentage and how many classes you need or can miss.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="attendance-calculator" aria-pressed="false" aria-label="Favorite Attendance Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="final grade calculator education final grade calculator, grade needed on final, exam score needed work out the final exam score you need to reach your desired course grade.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../final-grade-calculator/">Final Grade Calculator</a></h3></div>
+<p>Work out the final exam score you need to reach your desired course grade.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="final-grade-calculator" aria-pressed="false" aria-label="Favorite Final Grade Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="grade calculator education grade calculator, points to percentage, letter grade, test grade turn points earned and points possible into a percentage and letter grade.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../grade-calculator/">Grade Calculator</a></h3></div>
+<p>Turn points earned and points possible into a percentage and letter grade.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="grade-calculator" aria-pressed="false" aria-label="Favorite Grade Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="gpa calculator education gpa calculator, grade point average, college gpa, credits calculate grade point average from letter grades and course credits.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../gpa-calculator/">GPA Calculator</a></h3></div>
+<p>Calculate grade point average from letter grades and course credits.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="gpa-calculator" aria-pressed="false" aria-label="Favorite GPA Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="cgpa calculator education cgpa calculator, cumulative gpa, cgpa to percentage, semester gpa calculate cumulative gpa across semesters from semester gpas and credits.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../cgpa-calculator/">CGPA Calculator</a></h3></div>
+<p>Calculate cumulative GPA across semesters from semester GPAs and credits.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="cgpa-calculator" aria-pressed="false" aria-label="Favorite CGPA Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="exam percentage calculator education exam percentage calculator, marks percentage, percentage of marks calculate your exam percentage from marks obtained and total marks.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../exam-percentage-calculator/">Exam Percentage Calculator</a></h3></div>
+<p>Calculate your exam percentage from marks obtained and total marks.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="exam-percentage-calculator" aria-pressed="false" aria-label="Favorite Exam Percentage Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-e.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
