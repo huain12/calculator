@@ -51,6 +51,13 @@
         var num = '';
         while (i < s.length && /[0-9.]/.test(s[i])) num += s[i++];
         if ((num.match(/\./g) || []).length > 1) throw new Error('Invalid number');
+        // Scientific notation: 1e3, 2.5e-4 (only when digits follow the e)
+        if ((s[i] === 'e' || s[i] === 'E') && /[0-9]/.test(s[i + 1] || '') ||
+            (s[i] === 'e' || s[i] === 'E') && (s[i + 1] === '+' || s[i + 1] === '-') && /[0-9]/.test(s[i + 2] || '')) {
+          num += s[i++];
+          if (s[i] === '+' || s[i] === '-') num += s[i++];
+          while (i < s.length && /[0-9]/.test(s[i])) num += s[i++];
+        }
         tokens.push({ t: 'num', v: parseFloat(num) }); continue;
       }
       if (/[a-zA-Z]/.test(c)) {
@@ -74,13 +81,28 @@
       }
       return v;
     }
+    function startsOperand(tk) {
+      return !!tk && (tk.t === 'num' || tk.t === '(' || tk.t === 'name');
+    }
     function parseTerm() {
       var v = parseUnary();
-      while (peek() && (peek().t === '*' || peek().t === '/' || peek().t === '%')) {
-        var op = next().t, r = parseUnary();
-        if (op === '*') v = v * r;
-        else if (op === '/') { if (r === 0) throw new Error('Division by zero'); v = v / r; }
-        else v = v % r;
+      while (peek()) {
+        var tk = peek();
+        if (tk.t === '*' || tk.t === '/') {
+          var op = next().t, r = parseUnary();
+          if (op === '*') v = v * r;
+          else { if (r === 0) throw new Error('Division by zero'); v = v / r; }
+        } else if (tk.t === '%' && startsOperand(tokens[pos + 1])) {
+          // Binary % is modulo when an operand follows: 7%3 = 1.
+          // (Postfix percent, 15% = 0.15, is handled in parsePostfix.)
+          next();
+          var m = parseUnary();
+          if (m === 0) throw new Error('Division by zero');
+          v = v % m;
+        } else if (tk.t === '(' || (tk.t === 'name' && tk.v !== 'e')) {
+          // Implicit multiplication: 2(3+1), 2π, 3sin(30)
+          v = v * parseUnary();
+        } else break;
       }
       return v;
     }
@@ -96,8 +118,10 @@
     }
     function parsePostfix() {
       var v = parseAtom();
-      while (peek() && peek().t === '!') {
-        next();
+      while (peek() && (peek().t === '!' ||
+             (peek().t === '%' && !startsOperand(tokens[pos + 1])))) {
+        var op = next().t;
+        if (op === '%') { v = v / 100; continue; } // postfix percent: 15% = 0.15
         if (v < 0 || Math.floor(v) !== v || v > 170) throw new Error('Factorial needs an integer 0–170');
         var r = 1; for (var k = 2; k <= v; k++) r *= k; v = r;
       }
@@ -107,8 +131,8 @@
       sin: function (x) { return Math.sin(degMode ? x * Math.PI / 180 : x); },
       cos: function (x) { return Math.cos(degMode ? x * Math.PI / 180 : x); },
       tan: function (x) { return Math.tan(degMode ? x * Math.PI / 180 : x); },
-      asin: function (x) { var r = Math.asin(x); return degMode ? r * 180 / Math.PI : r; },
-      acos: function (x) { var r = Math.acos(x); return degMode ? r * 180 / Math.PI : r; },
+      asin: function (x) { if (x < -1 || x > 1) throw new Error('asin needs a value between -1 and 1'); var r = Math.asin(x); return degMode ? r * 180 / Math.PI : r; },
+      acos: function (x) { if (x < -1 || x > 1) throw new Error('acos needs a value between -1 and 1'); var r = Math.acos(x); return degMode ? r * 180 / Math.PI : r; },
       atan: function (x) { var r = Math.atan(x); return degMode ? r * 180 / Math.PI : r; },
       log: function (x) { if (x <= 0) throw new Error('log of non-positive'); return Math.log10(x); },
       ln: function (x) { if (x <= 0) throw new Error('ln of non-positive'); return Math.log(x); },
