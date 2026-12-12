@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mode Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Find the most frequent value in a list, including multiple modes. Free, fast and accurate mode calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/mode-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Mode Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Find the most frequent value in a list, including multiple modes. Free, fast and accurate mode calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/mode-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mode Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Find the most frequent value in a list, including multiple modes. Free, fast and accurate mode calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Mode Calculator","url":"https://huain12.github.io/calculator/mode-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Find the most frequent value in a list, including multiple modes."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Math Calculators","item":"https://huain12.github.io/calculator/category/math/"},{"@type":"ListItem","position":3,"name":"Mode Calculator","item":"https://huain12.github.io/calculator/mode-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can a list have more than one mode?","acceptedAnswer":{"@type":"Answer","text":"Yes. If two values tie for the highest frequency the data is bimodal, and with more tied values it is multimodal."}},{"@type":"Question","name":"What if every number appears once?","acceptedAnswer":{"@type":"Answer","text":"Then there is no mode, because no value is more frequent than the others."}},{"@type":"Question","name":"Is the mode useful for non-numeric data?","acceptedAnswer":{"@type":"Answer","text":"Very much so. The most common shoe size or favourite colour is a mode, even though a mean would make no sense."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/math/">Math Calculators</a><span aria-hidden="true">›</span>
+<span aria-current="page">Mode Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Math Calculators</span>
+<h1>Mode Calculator</h1>
+<p class="lede">Find the most frequent value in a list, including multiple modes.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="mode-calculator">
+<section class="panel" aria-label="Mode Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Mode Calculator works</h2>
+<p>The mode is the value that occurs most often in a set of data, which makes it the natural average for categories and sizes as well as numbers. A list can have one mode, several modes, or no mode at all when every value appears only once.</p>
+<h2>Formula</h2>
+<div class="formula-box">Count how often each value appears. The mode is the value (or values) with the highest frequency.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Numbers:</strong> 2, 3, 3, 5, 7, 7, 7, 9</li></ul>
+<p>7 appears three times, more than any other value, so the mode is 7.</p>
+<p>Result: <span class="ex-result">7</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>Can a list have more than one mode?</summary><p>Yes. If two values tie for the highest frequency the data is bimodal, and with more tied values it is multimodal.</p></details>
+<details><summary>What if every number appears once?</summary><p>Then there is no mode, because no value is more frequent than the others.</p></details>
+<details><summary>Is the mode useful for non-numeric data?</summary><p>Very much so. The most common shoe size or favourite colour is a mode, even though a mean would make no sense.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Math Calculators and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="math" data-search="median calculator math calculators median calculator, middle value, median of numbers find the middle value of a list, with the sorted list shown.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../median-calculator/">Median Calculator</a></h3></div>
+<p>Find the middle value of a list, with the sorted list shown.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="median-calculator" aria-pressed="false" aria-label="Favorite Median Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="mean calculator math calculators mean calculator, arithmetic mean, geometric mean calculator arithmetic mean of a list, with sum, count and geometric mean.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../mean-calculator/">Mean Calculator</a></h3></div>
+<p>Arithmetic mean of a list, with sum, count and geometric mean.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="mean-calculator" aria-pressed="false" aria-label="Favorite Mean Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="average calculator math calculators average calculator, mean of numbers, average of a list find the average, sum, count, minimum and maximum of a list of numbers.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../average-calculator/">Average Calculator</a></h3></div>
+<p>Find the average, sum, count, minimum and maximum of a list of numbers.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="average-calculator" aria-pressed="false" aria-label="Favorite Average Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="basic calculator math calculators basic calculator, simple calculator, add subtract multiply divide, online calculator add, subtract, multiply and divide with a simple on-screen keypad.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../basic-calculator/">Basic Calculator</a></h3></div>
+<p>Add, subtract, multiply and divide with a simple on-screen keypad.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="basic-calculator" aria-pressed="false" aria-label="Favorite Basic Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="scientific calculator math calculators scientific calculator, trig calculator, log calculator, square root, powers powers, roots, logarithms, trigonometry and constants on one keypad.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../scientific-calculator/">Scientific Calculator</a></h3></div>
+<p>Powers, roots, logarithms, trigonometry and constants on one keypad.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="scientific-calculator" aria-pressed="false" aria-label="Favorite Scientific Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="math" data-search="percentage calculator math calculators percentage calculator, percent change, what percent of, percent of a number find percentages, percentage change and part-of-whole values instantly.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".6" fill="currentColor"/><circle cx="12" cy="12" r=".6" fill="currentColor"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".6" fill="currentColor"/><circle cx="12" cy="15.5" r=".6" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".6" fill="currentColor"/></svg></span>
+<h3><a href="../percentage-calculator/">Percentage Calculator</a></h3></div>
+<p>Find percentages, percentage change and part-of-whole values instantly.</p>
+<div class="card-meta"><span class="badge">Math</span>
+<button type="button" class="fav-btn" data-fav="percentage-calculator" aria-pressed="false" aria-label="Favorite Percentage Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-a.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
