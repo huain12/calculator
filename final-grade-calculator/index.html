@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final Grade Calculator — Free Online Calculator | Ultimate Calculator Pro</title>
+<meta name="description" content="Work out the final exam score you need to reach your desired course grade. Free, fast and accurate final grade calculator with formula, worked example and FAQs. No sign-up required.">
+<link rel="canonical" href="https://huain12.github.io/calculator/final-grade-calculator/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ultimate Calculator Pro">
+<meta property="og:title" content="Final Grade Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta property="og:description" content="Work out the final exam score you need to reach your desired course grade. Free, fast and accurate final grade calculator with formula, worked example and FAQs. No sign-up required.">
+<meta property="og:url" content="https://huain12.github.io/calculator/final-grade-calculator/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Final Grade Calculator — Free Online Calculator | Ultimate Calculator Pro">
+<meta name="twitter:description" content="Work out the final exam score you need to reach your desired course grade. Free, fast and accurate final grade calculator with formula, worked example and FAQs. No sign-up required.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../manifest.json">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ucp-theme'));if(t)document.documentElement.setAttribute('data-theme',t);else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Final Grade Calculator","url":"https://huain12.github.io/calculator/final-grade-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Work out the final exam score you need to reach your desired course grade."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://huain12.github.io/calculator/"},{"@type":"ListItem","position":2,"name":"Education","item":"https://huain12.github.io/calculator/category/education/"},{"@type":"ListItem","position":3,"name":"Final Grade Calculator","item":"https://huain12.github.io/calculator/final-grade-calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What if the required score is over 100%?","acceptedAnswer":{"@type":"Answer","text":"The desired grade cannot be reached, even with a perfect final. The best possible course grade row shows your ceiling."}},{"@type":"Question","name":"What does already secured mean?","acceptedAnswer":{"@type":"Answer","text":"Your current marks alone reach the target, so the required score is zero or below."}},{"@type":"Question","name":"Where do I find the final exam weight?","acceptedAnswer":{"@type":"Answer","text":"It is in the course syllabus or grading breakdown, often stated as a percentage of the total grade."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a class="logo" href="../index.html" aria-label="Ultimate Calculator Pro home">
+<span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="8.5" cy="12" r=".8" fill="currentColor"/><circle cx="12" cy="12" r=".8" fill="currentColor"/><circle cx="15.5" cy="12" r=".8" fill="currentColor"/><circle cx="8.5" cy="15.5" r=".8" fill="currentColor"/><circle cx="12" cy="15.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="15.5" r=".8" fill="currentColor"/></svg></span>
+<span>Ultimate Calculator <em>Pro</em></span></a>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="../index.html">Home</a>
+<a href="../index.html#categories">Categories</a>
+<a href="../index.html#all-calculators">All Calculators</a>
+<a href="../about/">About</a>
+<a href="../contact/">Contact</a>
+</nav>
+<button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<button class="icon-btn" id="theme-toggle" aria-label="Switch theme">◐</button>
+</div>
+</header>
+
+<main id="main" class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../index.html">Home</a><span aria-hidden="true">›</span>
+<a href="../category/education/">Education</a><span aria-hidden="true">›</span>
+<span aria-current="page">Final Grade Calculator</span>
+</nav>
+<div class="calc-head">
+<span class="badge">Education</span>
+<h1>Final Grade Calculator</h1>
+<p class="lede">Work out the final exam score you need to reach your desired course grade.</p>
+</div>
+
+<div class="calc-layout" id="calc-app" data-slug="final-grade-calculator">
+<section class="panel" aria-label="Final Grade Calculator inputs">
+<h2>Enter values</h2>
+<form id="calc-form" novalidate></form>
+<div class="btn-row">
+<button type="button" class="btn btn-primary" id="btn-calculate">Calculate</button>
+<button type="button" class="btn" id="btn-clear">Clear / Reset</button>
+</div>
+<div class="precision-row">
+<label for="precision-select">Decimal places</label>
+<select id="precision-select">
+<option value="0">0</option><option value="1">1</option><option value="2">2</option>
+<option value="3">3</option><option value="4">4</option><option value="6">6</option>
+</select>
+<span>Results update live as you type.</span>
+</div>
+
+</section>
+
+<section class="panel result-panel" aria-label="Result">
+<h2>Result</h2>
+<div id="calc-result" aria-live="polite"><p class="empty-note">Enter values to see your result.</p></div>
+<div class="result-actions">
+<button type="button" class="btn" id="btn-copy">Copy result</button>
+<button type="button" class="btn" id="btn-share">Share</button>
+<button type="button" class="btn" id="btn-favorite" aria-pressed="false">☆ Add to favorites</button>
+</div>
+<h2 style="margin-top:28px">Recent calculations</h2>
+<div id="calc-history"><p class="empty-note">Your recent calculations on this calculator will appear here.</p></div>
+</section>
+</div>
+
+<div class="ad-slot" aria-hidden="true"></div>
+
+<section class="content-block">
+<h2>How the Final Grade Calculator works</h2>
+<p>Your current grade covers the part of the course already marked, and the final exam fills the rest. This solves for the exam score that lands exactly on your target, and tells you plainly if the target is already secured or out of reach.</p>
+<h2>Formula</h2>
+<div class="formula-box">Required final score = (desired grade − current grade × (1 − weight)) ÷ weight, with weight as a decimal. Above 100% means the goal is not reachable.</div>
+</section>
+
+<section class="content-block">
+<h2>Example calculation</h2>
+<div class="example-box">
+<ul><li><strong>Current grade:</strong> 88 %</li><li><strong>Desired final grade:</strong> 90 %</li><li><strong>Final exam weight:</strong> 40 %</li></ul>
+<p>(90 − 88 × 0.6) ÷ 0.4 = (90 − 52.8) ÷ 0.4 = 93% needed on the final.</p>
+<p>Result: <span class="ex-result">93% needed</span></p>
+</div>
+</section>
+
+<section class="content-block faq">
+<h2>Frequently asked questions</h2>
+<details><summary>What if the required score is over 100%?</summary><p>The desired grade cannot be reached, even with a perfect final. The best possible course grade row shows your ceiling.</p></details>
+<details><summary>What does already secured mean?</summary><p>Your current marks alone reach the target, so the required score is zero or below.</p></details>
+<details><summary>Where do I find the final exam weight?</summary><p>It is in the course syllabus or grading breakdown, often stated as a percentage of the total grade.</p></details>
+</section>
+
+<section class="block">
+<div class="section-head"><div><h2>Related calculators</h2>
+<p>More tools from Education and beyond.</p></div></div>
+<div class="grid">
+<article class="card" data-cat="education" data-search="grade calculator education grade calculator, points to percentage, letter grade, test grade turn points earned and points possible into a percentage and letter grade.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../grade-calculator/">Grade Calculator</a></h3></div>
+<p>Turn points earned and points possible into a percentage and letter grade.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="grade-calculator" aria-pressed="false" aria-label="Favorite Grade Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="gpa calculator education gpa calculator, grade point average, college gpa, credits calculate grade point average from letter grades and course credits.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../gpa-calculator/">GPA Calculator</a></h3></div>
+<p>Calculate grade point average from letter grades and course credits.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="gpa-calculator" aria-pressed="false" aria-label="Favorite GPA Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="weighted average calculator education weighted average calculator, weighted mean, values and weights calculate a weighted average from a list of values and their weights.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../weighted-average-calculator/">Weighted Average Calculator</a></h3></div>
+<p>Calculate a weighted average from a list of values and their weights.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="weighted-average-calculator" aria-pressed="false" aria-label="Favorite Weighted Average Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="cgpa calculator education cgpa calculator, cumulative gpa, cgpa to percentage, semester gpa calculate cumulative gpa across semesters from semester gpas and credits.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../cgpa-calculator/">CGPA Calculator</a></h3></div>
+<p>Calculate cumulative GPA across semesters from semester GPAs and credits.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="cgpa-calculator" aria-pressed="false" aria-label="Favorite CGPA Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="exam percentage calculator education exam percentage calculator, marks percentage, percentage of marks calculate your exam percentage from marks obtained and total marks.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../exam-percentage-calculator/">Exam Percentage Calculator</a></h3></div>
+<p>Calculate your exam percentage from marks obtained and total marks.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="exam-percentage-calculator" aria-pressed="false" aria-label="Favorite Exam Percentage Calculator">☆</button></div>
+</article>
+<article class="card" data-cat="education" data-search="marks calculator education marks calculator, total marks, subject marks percentage, average marks total subject marks and find overall percentage, average, highest, and lowest.">
+<div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+<h3><a href="../marks-calculator/">Marks Calculator</a></h3></div>
+<p>Total subject marks and find overall percentage, average, highest, and lowest.</p>
+<div class="card-meta"><span class="badge">Education</span>
+<button type="button" class="fav-btn" data-fav="marks-calculator" aria-pressed="false" aria-label="Favorite Marks Calculator">☆</button></div>
+</article>
+</div>
+</section>
+</main>
+<script src="../assets/js/defs-e.js" defer></script>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<h3>Ultimate Calculator Pro</h3>
+<p>150+ free online calculators for math, finance, health, dates, education, business, construction and everyday life. Fast, accurate and easy to use — no sign-up needed.</p>
+</div>
+<div><h3>Categories</h3><ul><li><a href="../category/math/">Math Calculators</a></li><li><a href="../category/finance/">Finance Calculators</a></li><li><a href="../category/health/">Health &amp; Fitness</a></li><li><a href="../category/age-date/">Age &amp; Date</a></li><li><a href="../category/education/">Education</a></li><li><a href="../category/business/">Business</a></li><li><a href="../category/construction/">Construction &amp; Home</a></li></ul></div>
+<div><h3>More Categories</h3><ul><li><a href="../category/conversion/">Unit Converters</a></li><li><a href="../category/automotive/">Automotive</a></li><li><a href="../category/everyday/">Everyday Calculators</a></li><li><a href="../category/advanced-math/">Advanced Math</a></li><li><a href="../category/more-tools/">More Useful Tools</a></li><li><a href="../category/additional/">Additional Calculators</a></li></ul></div>
+<div><h3>Company</h3><ul>
+<li><a href="../about/">About Us</a></li>
+<li><a href="../contact/">Contact Us</a></li>
+<li><a href="../privacy-policy/">Privacy Policy</a></li>
+<li><a href="../terms/">Terms &amp; Conditions</a></li>
+<li><a href="../disclaimer/">Disclaimer</a></li>
+<li><a href="../cookie-policy/">Cookie Policy</a></li>
+</ul></div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Ultimate Calculator Pro. All rights reserved.</span>
+<span>Results are estimates for general information — see our <a href="../disclaimer/">disclaimer</a>.</span>
+</div>
+</div>
+</footer>
+<script src="../assets/js/helpers.js" defer></script>
+<script src="../assets/js/engine.js" defer></script>
+</body>
+</html>
